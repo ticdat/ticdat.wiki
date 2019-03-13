@@ -9,6 +9,7 @@ Add pandatfactory
 Better AMPL support
 
 Documentation now available at opalytics.github.io/opalytics-ticdat
+
 ----
 
 
