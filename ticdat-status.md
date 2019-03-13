@@ -1,0 +1,33 @@
+# Status
+
+`ticdat` 0.2.16 is currently available on [PyPi](https://pypi.python.org/pypi/ticdat/).
+
+`ticdat` supports both Python 2.7 and 3.5. 
+
+On-line documentation is [here](http://opalytics.github.io/opalytics-ticdat/).
+
+# Installation instructions
+
+```
+pip install ticdat
+```
+
+## Additional packages
+
+`ticdat` works almost exclusively with the [Python Standard Library](https://docs.python.org/2/library/). It specifies no auto-installed dependencies.
+
+The following packages are optionally recognized.
+ * `pandas` needs to be installed to use `PanDatFactory`. This is the only additional package you need to install if you wish to build models with `PanDatFactory` (other than the optimization engine packages such as `amplpy` or `gurobipy`).
+ * `xlrd`, `xlwt`, `xlsxwriter` 
+   * You will need to install these packages yourself to empower the `TicDatFactory.xls` attribute functionality.
+   * These packages should be installed for you if you install Python via [Anaconda](https://www.continuum.io/downloads).
+
+* `pyodbc`, `pypyodbc`
+  * You will need to install either `pyodbc` or `pypyodbc` package to empower the `TicDatFactory.mdb` attribute functionality.
+  * The `mdb` attribute can be used to read and write Access .mdb/.accdb files.
+  * For .accdb files, we recommend installing `pyodbc` and also running the [accdb_create_setup.py](https://github.com/opalytics/opalytics-ticdat/blob/master/accdb_create_setup.py) supplemental set-up script. This is the preferred installation for allowing reading/writing of .accdb files. Note that accdb_create_setup.py won't be installed via the `pip install ticdat` step, so you will need to create this file yourself from this [link](https://github.com/opalytics/opalytics-ticdat/blob/master/accdb_create_setup.py).
+
+`ticdat` can also take advantage of the leading Python optimization packages if they are installed. See [here](ticdat-and-Optimization-Engines) for more information.
+
+
+  
