@@ -7,8 +7,6 @@ _0.2.18 Release Notes_
 Cleaned up old company names.
 
 ------------------
-
-------------------
 _0.2.17 Release Notes_
 
 Added `as_table` argument to `PanDatFactory.find_foreign_key_failure`
