@@ -4,7 +4,7 @@ For developers who prefer other modeling languages to AMPL, we do provide some c
 
 ### Input data integrity checking with ticdat and AMPL
 
-The design goals of `ticdat` were inspired by AMPL’s pattern of cleanly separating model from data, as well as its ability to thoroughly validate input data prior to solving. As a result, the [AMPL examples](https://github.com/opalytics/opalytics-ticdat/tree/master/examples/amplpy) all demonstrate data integrity checking that is technically redundant. That is to say, the AMPL model should never encounter a data integrity failure, because the `ticdat` code is comprehensively checking for problems in the input data.  
+The design goals of `ticdat` were inspired by AMPL’s pattern of cleanly separating model from data, as well as its ability to thoroughly validate input data prior to solving. As a result, the [AMPL examples](https://github.com/ticdat/ticdat/tree/master/examples/amplpy) all demonstrate data integrity checking that is technically redundant. That is to say, the AMPL model should never encounter a data integrity failure, because the `ticdat` code is comprehensively checking for problems in the input data.  
 
 That said, we encourage developers to validate their data both with `ticdat` and AMPL code, just as we demonstrate. There are a couple of reasons to prefer this approach.
 
