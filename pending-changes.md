@@ -1,13 +1,19 @@
  My thinking is to maintain this page "blog style". I.e. most recent change summary on top, and older release notes scrolling backwards through time below that. I don't want to clutter the wiki name space with a lot of release notes.
 
-Commit summary since #[211](https://github.com/opalytics/opalytics-ticdat/pull/211). This  commit bumped to 0.2.16 (we skipped 2.1.14, 0.2.15). The work in progress release notes (for 0.2.17 are thus in the section below.
+
+------------------
+_0.2.18 Release Notes_
+
+Cleaned up old company names.
 
 ------------------
 
+------------------
+_0.2.17 Release Notes_
+
 Added `as_table` argument to `PanDatFactory.find_foreign_key_failure`
 
-
-_thus endeth the 0.2.17 Release Notes_
+Fixed a few minor bugs and made an internal release for the Opex team.
 
 ------------------
 ## Release 0.2.16 Below
