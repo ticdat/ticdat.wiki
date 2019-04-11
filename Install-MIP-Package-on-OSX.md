@@ -32,4 +32,3 @@ It's just that easy!
    * I just redo this step every time I test `ticdat` against xpress, but obviously there is some way to automate this step.
  * Again try `import xpress`. If there is a licensing error, make sure to get the appropriate .xpr licensing file and place it in the directory you're running from. 
 
-Feel free to email me with suggestions on how to improve this page. ticdat@opalytics.com
