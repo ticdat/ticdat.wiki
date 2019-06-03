@@ -1,5 +1,10 @@
  My thinking is to maintain this page "blog style". I.e. most recent change summary on top, and older release notes scrolling backwards through time below that. I don't want to clutter the wiki name space with a lot of release notes.
 
+------------------
+_0.2.19 Release Notes_
+
+Issue #7 (faster PanDatFactory data integrity checks)
+Minor comment improvements
 
 ------------------
 _0.2.18 Release Notes_
