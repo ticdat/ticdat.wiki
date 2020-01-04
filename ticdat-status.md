@@ -1,6 +1,6 @@
 # Status
 
-`ticdat` 0.2.18 is currently available on [PyPi](https://pypi.python.org/pypi/ticdat/).
+`ticdat` 0.2.18 is currently available on [PyPi](https://pypi.python.org/pypi/ticdat/). ***Note that Enframe users should download the newer version of ticdat that is available on Oppi***
 
 `ticdat` supports Python 3.* only. 
 
