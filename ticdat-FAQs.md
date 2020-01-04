@@ -6,4 +6,4 @@
 * How does `ticdat` relate to [pandas](ticdat-is-not-pandas)?
 * What type of data science engines does `ticdat` [support](ticdat-and-Optimization)?  
 * Is `ticdat` compatible with Python 3.x?
-  * Yes. We test it with 2.7 and 3.5.
+  * Yes. However, we have **dropped support** for Python 2.x.
