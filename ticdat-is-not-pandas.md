@@ -7,7 +7,7 @@ predefined schema, and facilitates rich integrity checks based on schema defined
 
 ### As an alternative to pandas
 
-One of the goals of `ticdat` is to appeal to developers who want the data wrangling power of Python without the additional training requirement of learning `pandas`. For this purpose,  the `TicDatFactory` class can be used to create `TicDat` objects. Whereas `PanDat` renders tables as `pandas.DataFrame` objects, `TicDat` uses a dict-of-dicts format that can be easily understood by any programmer familiar with standard Python dictionaries. 
+One of the goals of `ticdat` is to appeal to developers who want the data wrangling power of Python without the additional training requirement of learning `pandas`, or for situations where `pandas.DataFrame` objects are an awkward fit. For this purpose,  the `TicDatFactory` class can be used to create `TicDat` objects. Whereas `PanDat` renders tables as `pandas.DataFrame` objects, `TicDat` uses a dict-of-dicts format that can be easily understood by any programmer familiar with standard Python dictionaries. 
 
 Of course, `TicDatFactory` also provides functionality that isn't part of pandas. Defining a relational data schema, filtering data integrity problems based on that schema, and using the schema to performing cascading renaming of entities are all part of `TicDatFactory`.  
 
