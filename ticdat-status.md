@@ -27,7 +27,7 @@ The following packages are optionally recognized.
   * The `mdb` attribute can be used to read and write Access .mdb/.accdb files.
   * For .accdb files, we recommend installing `pyodbc` and also running the [accdb_create_setup.py](https://github.com/ticdat/ticdat/blob/master/accdb_create_setup.py) supplemental set-up script. This is the preferred installation for allowing reading/writing of .accdb files. Note that accdb_create_setup.py won't be installed via the `pip install ticdat` step, so you will need to create this file yourself from this [link](https://github.com/ticdat/ticdat/blob/master/accdb_create_setup.py).
 
-`ticdat` can also take advantage of the leading Python optimization packages if they are installed. See [here](ticdat-and-Optimization-Engines) for more information.
+`ticdat` can also take advantage of the leading Python optimization and machine learning packages if they are installed. See [here](ticdat-and-Optimization) for more information.
 
 
   
