@@ -3,7 +3,7 @@ It should be noted that `ticdat` is in no way meant to be a replacement to [pand
 ### Enhancing the power of pandas
 
 The `PanDatFactory` class implements a shim library that organizes `pandas.DataFrame` objects into a
-predefined schema, and facilitates rich integrity checks based on schema defined rules. Essentially, `PanDatFactory` brings [ORM](https://en.wikipedia.org/wiki/Object-relational_mapping) style functionality to `pandas`. However, while traditional SQL databases block the storage of dirty data, the goal of `PanDatFactory` is to allow a broad range of data to be stored in a `PanDat` object, and then to provide bulk query routines to diagnose data integrity failures. The strategy is more appropriate for the sort of complex engines that are typically built with tools like [AMPL](https://ampl.com/). (Indeed, AMPL's ability to separate model from data and to provide a rich set of pre-solve data integrity checks were the inspiration for `ticdat`).
+predefined schema, and facilitates rich integrity checks based on schema defined rules. Essentially, `PanDatFactory` brings [ORM](https://en.wikipedia.org/wiki/Object-relational_mapping) style functionality to `pandas`. However, while traditional SQL databases block the storage of dirty data, the goal of `PanDatFactory` is to allow a broad range of data to be stored in a `PanDat` object, and then to provide bulk query routines to diagnose data integrity failures. 
 
 ### As an alternative to pandas
 
