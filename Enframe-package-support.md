@@ -24,8 +24,10 @@ if __name__ == "__main__":
     standard_main(input_schema, solution_schema, solve)
 ```
 
-This would allow your diet package (in the diet directory) to be launched from the command line like this.
+This would allow your diet package to be launched from the command line like this.
 
 ```
 python -m diet -i diet_sample_data -o diet_solution_data
 ```
+
+Here I am assuming there is a directory called diet that has the .py files in it (to include the `__main__.py`) and an directory called diet_sample_data that has the .csv input files. The solution will be written out to .csv files in the diet_solution_data directory, which `ticdat` will create as needed.
