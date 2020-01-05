@@ -1,1 +1,1 @@
-Enframe 3.0 now automatically supports ticdat.
+Enframe 3.0 now automatically supports ticdat. The ticdat example .py files can now be uploaded directly to Enframe via the "new application button". From here, you select the TICDAT upload option. (See below).
