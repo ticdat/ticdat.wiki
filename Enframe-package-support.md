@@ -27,5 +27,5 @@ if __name__ == "__main__":
 This would allow your diet package (in the diet directory) to be launched from the command line like this.
 
 ```
-python -m diet -i in
+python -m diet -i diet_sample_data -o diet_solution_data
 ```
