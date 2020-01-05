@@ -1,3 +1,13 @@
 Enframe 3.0 now automatically supports ticdat. The ticdat example .py files can now be uploaded directly to Enframe via the "new application button". From here, you select the Ticdat upload option. (See below).
 
 ![ticdat on enframe](https://user-images.githubusercontent.com/5625059/71773551-bd989900-2f13-11ea-925d-5ef644ae7ec4.png)
+
+If your app is small enough to be a single .py file, then the workflow here is pretty simple.
+
+1. Build a .py file that works well against data in .csv/Excel format. 
+1. Upload the .py file via the second choice in the image above.
+1. Upload your data into the new, empty, scenario created by the launched app.
+
+If your app is misbehaving online, then debugging it should be easy. Download the data into .csv format, and then debug it offline using PyCharm or whatever debugging tools you prefer.
+
+If your app is too big to be a single file, then we recommend you build a package instead. See [here](enframe-package-support) for more details.
