@@ -14,3 +14,18 @@ from diet.schemas import input_schema, solution_schema
 from diet.solve_code import solve
 __all__ = ["input_schema", "solution_schema", "solve"]
 ```
+
+In addition to the `__init__.py` file, it is very likely that your package will want a `__main__.py` file as well. This is because your package should have a command line interface. To continue with our diet example, the `__main__.py` file would look like this.
+
+```
+from ticdat import standard_main
+from diet import input_schema, solution_schema, solve
+if __name__ == "__main__":
+    standard_main(input_schema, solution_schema, solve)
+```
+
+This would allow your diet package (in the diet directory) to be launched from the command line like this.
+
+```
+python -m diet -i in
+```
