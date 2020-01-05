@@ -2,4 +2,4 @@ Building an app via the `ticdat` package is the most Pythonic way to create an E
 
 To begin, you need to find the app you built and download it from Enframe. An app can be downloaded in .zip format like this.
 
-![https://user-images.githubusercontent.com/5625059/71775680-d9169a80-2f39-11ea-8faa-f4e676710155.png](download .zip of app)
+![download app](https://user-images.githubusercontent.com/5625059/71775680-d9169a80-2f39-11ea-8faa-f4e676710155.png)
