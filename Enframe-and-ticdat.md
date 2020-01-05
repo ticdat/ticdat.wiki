@@ -11,3 +11,5 @@ If your app is small enough to be a single .py file, then the workflow here is p
 If your app is misbehaving online, then debugging it should be easy. Download the data into .csv format, and then debug it offline using PyCharm or whatever debugging tools you prefer.
 
 If your app is too big to be a single file, then we recommend you build a package instead. See [here](enframe-package-support) for more details.
+
+Note that the Ticdat upload and Scripts/.CSV upload methods are not inconsistent with each other. If the functionality available through Ticdat upload is insufficient to your needs, you can download the app and then re-upload it as a Scripts/.CSV directory. Note on that are [here](enframe-ticdat-to-scripts).
