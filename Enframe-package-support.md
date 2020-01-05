@@ -1,4 +1,4 @@
-Enframe can support basic packages via the Ticdat upload shown [here](Enframe-and-ticdat). The goal with Enframe package support was to remain consistent with Python best practices, while also providing a package support mechanism that would not intimidate developers new to Python.
+Enframe can support basic packages via the Ticdat upload button shown [here](Enframe-and-ticdat). The goal with Enframe package support was to remain consistent with Python best practices, while also providing a package support mechanism that would not intimidate developers new to Python.
 
 ### Package overview
 
