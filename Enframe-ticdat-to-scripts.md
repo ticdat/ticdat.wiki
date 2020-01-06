@@ -4,7 +4,7 @@ The good news here is that these two methods are consistent. The app that you bu
 
 To begin, you need to find the app you built and download it from Enframe. An app can be downloaded in .zip format like this.
 
-![download app](https://user-images.githubusercontent.com/5625059/71775680-d9169a80-2f39-11ea-8faa-f4e676710155.png)
+![download app](https://user-images.githubusercontent.com/5625059/71798448-f82f2e00-3006-11ea-9f5c-114f6e687c91.png)
 
 Unpacking this zip will create a directory named after your app, with two sub-directories inside it. The two sub-directories are config and scripts. 
 
