@@ -6,7 +6,7 @@ To begin, you need to find the app you built and download it from Enframe. An ap
 
 ![download app](https://user-images.githubusercontent.com/5625059/71775680-d9169a80-2f39-11ea-8faa-f4e676710155.png)
 
-Unpacking this zip will create two a directory named after your app, with two sub-directories inside it. The two sub-directories are config and scripts. 
+Unpacking this zip will create a directory named after your app, with two sub-directories inside it. The two sub-directories are config and scripts. 
 
 **Config**
 
