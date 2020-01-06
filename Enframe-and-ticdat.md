@@ -12,4 +12,6 @@ If your app is misbehaving online, then debugging it should be easy. Download th
 
 If your app is too big to be a single file, then we recommend you build a package instead. See [here](Enframe-package-support) for more details.
 
+Note that the Ticdat upload functionality assumes you are obeying ticdat naming convention [best practices](ticdat-naming-conventions). Failure to do so might result in ugly field and table names for your app.  
+
 Note that the Ticdat upload and Scripts/.CSV upload methods are not inconsistent with each other. If the functionality available through Ticdat upload is insufficient to your needs, you can download the app, edit the auto-generated files as needed, and then re-upload it as a Scripts/.CSV directory. Notes on that are [here](Enframe-ticdat-to-scripts).
