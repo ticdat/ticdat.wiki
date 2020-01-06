@@ -6,5 +6,8 @@ To begin, you need to find the app you built and download it from Enframe. An ap
 
 Unpacking this zip will create two a directory named after your app, with two sub-directories inside it. The two sub-directories are config and scripts. 
 
-* config
-* scripts 
+**Config**
+
+
+
+**Scripts** 
