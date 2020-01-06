@@ -32,5 +32,7 @@ python -m diet -i diet_sample_data -o diet_solution_data
 
 Here I am assuming there is a directory called diet that has the .py files in it (to include the `__main__.py`) and an directory called diet_sample_data that has the .csv input files. The solution will be written out to .csv files in the diet_solution_data directory, which `ticdat` will create as needed.
 
-**Caveat**
+### Caveat
+
+The current Enframe package support extends only one-tier package directories. That is to say, you can create a package directory named diet, and you can put files like `__init__.py`, `__main__.py`, `schemas.py`, `solve.py` etc. in that directory. But you cannot create a sub-directory within the diet directory. The functionality to support nested sub-directories will be added at some point in the future, but even one tier-package directories offer a significant improvement to the organization of large bodies of code when compared the limitation of a  single .py file.
 
