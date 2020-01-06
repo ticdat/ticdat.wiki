@@ -31,3 +31,6 @@ python -m diet -i diet_sample_data -o diet_solution_data
 ```
 
 Here I am assuming there is a directory called diet that has the .py files in it (to include the `__main__.py`) and an directory called diet_sample_data that has the .csv input files. The solution will be written out to .csv files in the diet_solution_data directory, which `ticdat` will create as needed.
+
+**Caveat**
+
