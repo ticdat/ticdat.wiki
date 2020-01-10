@@ -15,7 +15,9 @@ from diet.solve_code import solve
 __all__ = ["input_schema", "solution_schema", "solve"]
 ```
 
-In addition to the `__init__.py` file, it is very likely that your package will want a `__main__.py` file as well. This is because your package should have a command line interface. To continue with our diet example, the `__main__.py` file would look like this.
+In addition to the `__init__.py` file, it is very likely that your package will want a `__main__.py` file as well. This is because your package should have a command line interface, consistent with the sort of command line interface the `ticdat` example files have. (Note that packages like `pandas` or `gurobipy` don't have an obvious way to launch from the command line and thus don't need `__main__.py`). 
+
+To continue with our diet example, the `__main__.py` file would look like this.
 
 ```
 from ticdat import standard_main
