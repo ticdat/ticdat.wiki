@@ -8,10 +8,10 @@ Packages like `pandas` or `ticdat` itself are given additional code so that they
 
 ### Specific steps
 
-Put your .py files into a directory that has your package name. Be sure to add a `__init__.py` file that exposes the required components. An example of such a file, for a package named "diet" that had the files "schemas.py" and "solve_code.py" would be as follows.
+Put your .py files into a directory that has your package name. Be sure to add a `__init__.py` file that exposes the required components. An example of such a file, for a package named "diet_simple_package" that had the files "schemas.py" and "solve_code.py" would be as follows.
 ```
-from diet.schemas import input_schema, solution_schema
-from diet.solve_code import solve
+from diet_simple_package.schemas import input_schema, solution_schema
+from diet_simple_package.solve_code import solve
 __all__ = ["input_schema", "solution_schema", "solve"]
 ```
 
@@ -21,7 +21,7 @@ To continue with our diet example, the `__main__.py` file would look like this.
 
 ```
 from ticdat import standard_main
-from diet import input_schema, solution_schema, solve
+from diet_simple_package import input_schema, solution_schema, solve
 if __name__ == "__main__":
     standard_main(input_schema, solution_schema, solve)
 ```
@@ -29,10 +29,12 @@ if __name__ == "__main__":
 This would allow your diet package to be launched from the command line like this.
 
 ```
-python -m diet -i diet_sample_data -o diet_solution_data
+python -m diet_simple_package -i diet_sample_data -o diet_solution_data
 ```
 
-Here I am assuming there is a directory called diet that has the .py files in it (to include the `__main__.py`) and an directory called diet_sample_data that has the .csv input files. The solution will be written out to .csv files in the diet_solution_data directory, which `ticdat` will create as needed.
+Here I am assuming there is a directory called diet_simple_package that has the .py files in it (to include the `__main__.py`) and a directory called diet_sample_data that has the .csv input files. The solution will be written out to .csv files in the diet_solution_data directory, which `ticdat` will create as needed.
+
+You can see an example of this file structure [here](https://github.com/ticdat/ticdat/tree/develop/examples/expert_section/diet_simple_package).
 
 ### Caveat
 
