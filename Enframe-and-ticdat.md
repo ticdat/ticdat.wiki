@@ -15,3 +15,5 @@ If your app is too big to be a single file, then we recommend you build a packag
 Note that the Ticdat upload functionality assumes you are obeying ticdat naming convention [best practices](ticdat-naming-conventions). Failure to do so might result in ugly field and table names for your app.  
 
 Note that the Ticdat upload and Scripts/.CSV upload methods are not inconsistent with each other. If the functionality available through Ticdat upload is insufficient to your needs, you can download the app, edit the auto-generated files as needed, and then re-upload it as a Scripts/.CSV directory. Notes on that are [here](Enframe-ticdat-to-scripts).
+
+Also note that there are advanced techniques for configuring the Enframe GUI to your `ticdat` file or package. These involve adding attributes that Enframe can look for upon upload. As of now, the documentation of this functionality is internal, please refer to [ticdat support](mailto:peter.cacioppi@opexanalytics.com) for more information.
