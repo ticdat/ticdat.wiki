@@ -14,12 +14,18 @@ pip install ticdat
 
 # Beta releases
 
-The beta releases have historically been stable and bug free but of course it makes sense to share a share a newer version of ticdat than what is available on pypi. Because ticdat is pure Python it is easy to install it directly from Github itself. 
+Sometimes it makes sense to share a share a newer version of ticdat than what is available on pypi. Because ticdat is pure Python it is easy to install it directly from Github itself. 
 
 So to install a specific tagged version of ticdat (which might be an older version of ticdat, or might be a newer version than what is on pypi) use a command line this.
 
 ```
 pip install git+https://github.com/ticdat/ticdat.git@v0.2.19
+```
+
+Or if you're more brave and know the commit SHA you want
+
+```
+pip install git+https://github.com/ticdat/ticdat.git@97162289a9ca2d9fb251249eaa6b3bedea2a8912
 ```
 
 
