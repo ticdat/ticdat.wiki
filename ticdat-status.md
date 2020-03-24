@@ -22,6 +22,12 @@ So to install a specific tagged version of ticdat (which might be an older versi
 pip install git+https://github.com/ticdat/ticdat.git@v0.2.19
 ```
 
+Or for an internal version.
+
+```
+pip install git+https://github.com/ticdat/ticdat.git@0.2.19.3
+```
+
 Or if you're more brave and know the commit SHA you want
 
 ```
