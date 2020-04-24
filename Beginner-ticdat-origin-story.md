@@ -12,6 +12,8 @@ From this I learned two things.
 
 I still think this is a great way to code MIP equations - dictionaries are just very natural to the sort of looping that you want to write when translating a system of equations into code.
 
+### The solve function
+
 My next question was - "Ok, this is cheating, because the data is hard coded into the engine. What's an engine look like that actually reads/writes data from the file system or a database?". This lead me to the "separate model from data" diet examples below. This is a suite of examples that consist of 4 badly named files. Let me tour them in the proper order giving them more intelligent names.
 * [dietmodel.py](https://www.gurobi.com/documentation/5.0/examples/node134.html). Ought to be called `dietsolve.py`  since it defines the `solve` function that can be reused with different data sources. There is a secret reason as to why "model" is in the name, which I will explain in a second.
 * [diet2.py](https://www.gurobi.com/documentation/5.0/examples/node131.html) Ought to be called `dietdata.py` since all it does is create the input data and launch `dietmodel.solve`. 
