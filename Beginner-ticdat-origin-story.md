@@ -1,3 +1,5 @@
+[Beginner ticdat](Beginner-ticdat-intro)
+
 # Origin Story
 
 I wanted to use Python to build Mixed-Integer-Programming engines. At the time (Jan 2014) the only MIP that had a credible Python API was Gurobi, and so I looked to them for guidance. 
