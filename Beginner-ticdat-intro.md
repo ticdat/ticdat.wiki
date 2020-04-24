@@ -1,6 +1,6 @@
 # Beginner ticdat
 
-I've been involved in teaching people how to use `ticdat` since the summer of 2015. There are generally two responses.
+I've been teaching people how to use `ticdat` since the summer of 2015. There are generally two responses.
 > Hey this is easy!
 
 Or
