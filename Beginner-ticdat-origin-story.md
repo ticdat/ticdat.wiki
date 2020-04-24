@@ -16,3 +16,7 @@ My next question was - "Ok, this is cheating, because the data is hard coded int
 * [diet3.py](https://www.gurobi.com/documentation/5.0/examples/node132.html) Ought to be called `dietsqlite.py` since it launches `dietmodel.solve` from data read from a SQLite database.
 * [diet4.py](https://www.gurobi.com/documentation/5.0/examples/node133.html) Ought to be called `dietxls.py` since it launches  `dietmodel.solve` from data read from an Excel file.
 
+# Shhhh - here is a secret
+
+I have no explicit confirmation of this, but there is a lot of evidence that example sequence described above is itself copying a lot of ideas, and some terminology, from the [AMPL](https://en.wikipedia.org/wiki/AMPL) math programming language. Nothing wrong with that, the [OPL](https://en.wikipedia.org/wiki/Optimization_Programming_Language) programming language is pretty much a shameless copy of AMPL itself. AMPL was (is) a great little language that found a passionate following for a reason - it allowed people who weren't formal software engineers to build MIP engines.
+
