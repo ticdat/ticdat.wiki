@@ -7,7 +7,7 @@ Or
 
 > Do I really have to do this?
 
-If you're in the latter camp, then the **Beginner ticdat** section of the wiki is for you.  If you're one of the former, then the **Beginner ticdat** pages will probably not teach you anything you didn't already from a technical standpoint, but it might make you a more thoughtful user of `ticdat` and Python.
+If you're in the latter camp, then the **Beginner ticdat** section of the wiki is for you.  If you're one of the former, then the **Beginner ticdat** pages will probably not teach you anything you didn't already know from a technical standpoint, but it might make you a more thoughtful user of `ticdat` and Python.
 
 # Table of Contents
 
