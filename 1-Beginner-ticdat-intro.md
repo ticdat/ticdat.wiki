@@ -13,5 +13,5 @@ If you're in the latter camp, then the **Beginner ticdat** section of the wiki i
 
 Here is a listing of just the **Beginner ticdat** pages.
 
-1. [Origin story](Beginner-ticdat-origin-story) 
-1. [First Example](Beginner-ticdat-first-example)
+1. [Origin story](2-Beginner-ticdat-origin-story) 
+1. [First Example](3-Beginner-ticdat-first-example)
