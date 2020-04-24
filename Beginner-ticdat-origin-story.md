@@ -14,5 +14,5 @@ My next question was - "Ok, this is cheating, because the data is hard coded int
 * [dietmodel.py](https://www.gurobi.com/documentation/5.0/examples/node134.html). Ought to be called `dietsolve.py`  since it defines the `solve` function that can be reused with different data sources. There is a secret reason as to why "model" is in the name, which I will explain in a second.
 * [diet2.py](https://www.gurobi.com/documentation/5.0/examples/node131.html) Ought to be called `dietdata.py` since all it does is create the input data and launch `dietmodel.solve`. 
 * [diet3.py](https://www.gurobi.com/documentation/5.0/examples/node132.html) Ought to be called `dietsqlite.py` since it launches `dietmodel.solve` from data read from a SQLite database.
-*  
+* [diet4.py](https://www.gurobi.com/documentation/5.0/examples/node133.html) Ought to be called `dietxls.py` since it launches  `dietmodel.solve` from data read from an Excel file.
 
