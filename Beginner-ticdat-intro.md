@@ -1,0 +1,10 @@
+# Beginner ticdat - Intro and Table of Contents
+
+I've been involved in teaching people how to use `ticdat` since the summer of 2015. There are generally two responses.
+> Hey this is easy!
+
+Or
+
+> Do I really have to do this?
+
+If you're in the latter camp, then the **Beginner ticdat** section of the wiki is for you.  If you're one of the former, then **Beginner ticdat** will probably not teach you anything you didn't already know. 
