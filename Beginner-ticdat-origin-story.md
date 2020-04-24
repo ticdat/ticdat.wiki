@@ -4,4 +4,4 @@ I wanted to use Python to build Mixed-Integer-Programming engines. At the time (
 
 The "hello world" code I started with was this diet example [here].(https://www.gurobi.com/documentation/9.0/examples/diet_py.html). From this I learned two things.
 * It's convenient to put the data tables into dictionaries.
-* It's convenient to put the variables and constraints into dictionaries.  (This might be a little less obvious from the current example, but  of  `solve` function [here](https://github.com/ticdat/ticdat/blob/master/examples/gurobipy/simplest_examples/diet.py) are very similar to Gurobi's original diet.py example.
+* It's convenient to put the variables and constraints into dictionaries.  (This might be a little less obvious from the current example, but  bear in mind the  `solve` function [here](https://github.com/ticdat/ticdat/blob/master/examples/gurobipy/simplest_examples/diet.py) is very similar to the guts of Gurobi's original diet.py example - everything was based on "looping" constructs and dictionaries.)
