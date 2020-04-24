@@ -1,4 +1,4 @@
-[Origin story](Beginner-ticdat-origin-story) 
+[Origin story](2-Beginner-ticdat-origin-story) 
 
 # First Example
 
