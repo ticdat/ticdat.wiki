@@ -11,6 +11,6 @@ If you're in the latter camp, then the **Beginner ticdat** section of the wiki i
 
 # Table of Contents
 
-Here is a listing of just the **Beginner ticdat ** pages.
+Here is a listing of just the **Beginner ticdat** pages.
 
 1. [Origin story](Beginner-ticdat-origin-story) 
