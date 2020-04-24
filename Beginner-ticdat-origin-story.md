@@ -26,5 +26,7 @@ In the example above `dietmodel.py` is functioning as a .mod file, and the other
 
 ### Back on point
 
-Getting back to the point of the story, the lesson I learned from  this example (as well as my knowledge of AMPL and OPL) was "People a lot smarter than myself think that separating model from data is crucial, and the best way to do that with Python is to organize your engine around a solve function". This is a theme of `ticdat` - a lot of its core ideas could be traced back to the design goals of AMPL and OPL, which were put together by very smart and experienced people. If you want to achieve these goals without using the `ticdat` package itself, thats one thing, but if you want to eschew them entirely, you might want to consider the quantity and caliber of people who disagree with you.
+Getting back to the point of the story, the lesson I learned from  this example (as well as my knowledge of AMPL and OPL) was "People a lot smarter than myself think that separating model from data is crucial, and the best way to do that with Python is to organize your engine around a solve function". 
+
+In fact, "steal from smarter people" is a theme of `ticdat`. A lot of its core ideas could be traced back to the design goals of AMPL and OPL, which were put together by very smart and experienced people. If you want to achieve these goals without using the `ticdat` package itself, thats one thing, but if you want to eschew them entirely, you might want to consider the quantity and caliber of people who disagree with you.
 
