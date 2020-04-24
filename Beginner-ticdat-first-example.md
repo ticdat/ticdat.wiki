@@ -1,6 +1,6 @@
 [Origin story](Beginner-ticdat-origin-story) 
 
-# Adding Super Powers
+# First Example
 
 So far, my 2014 self has come to two conclusions.
 
