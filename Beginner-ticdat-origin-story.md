@@ -6,4 +6,9 @@ The "hello world" code I started with was this diet example [here](https://www.g
 
 From this I learned two things.
 * It's convenient to put the data tables into dictionaries.
-* It's convenient to put the variables and constraints into dictionaries. 
+* It's convenient to put variables and constraints into dictionaries. 
+
+I still think this is a great way to code MIP equations - dictionaries are just very natural to the sort of looping that you want to write when translating a system of equations into code.
+
+My next question was - "Ok, this is cheating, because the data is hard coded into the engine. What's a engine look like that actually reads/writes data from the file system or a database?". This lead me to the "separate model from data" diet examples below.
+
