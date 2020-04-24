@@ -20,5 +20,7 @@ My next question was - "Ok, this is cheating, because the data is hard coded int
 
 I have no explicit confirmation of this, but there is a lot of evidence that this example sequence is copying a lot of ideas, and some terminology, from the [AMPL](https://en.wikipedia.org/wiki/AMPL) math programming language. Nothing wrong with that, the [OPL](https://en.wikipedia.org/wiki/Optimization_Programming_Language) programming language is pretty much a shameless copy of AMPL itself. AMPL was (is) a great little language that found a passionate following for a reason - it allowed people who weren't formal software engineers to build MIP engines. 
 
-One of the core design ideas of AMPL is to separate model from data. You create a single .mod file with the mathematical logic (essentially the solve function) and then attach to whichever .dat files you want to connect it to outside data sources (to include simple hard coded data sets).
+One of the core design ideas of AMPL is to separate model from data. You create a single .mod file with the mathematical logic (essentially the solve function) and then attach to whichever .dat files you want to connect it to outside data sources (to include simple hard coded data sets). Then you launch whichever .mod/.dat pair is appropriate. 
+
+In the example above `dietmodel.py` is functioning as a .mod file, and the other files are functioning as .dat files. The consistency is too close for me to believe this was completely accidental, but thats fine - the main thing is its a great example sequence.
 
