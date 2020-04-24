@@ -5,7 +5,7 @@
 So far, my 2014 self has come to two conclusions.
 
 * Putting data and into dictionaries is very convenient. 
-* Separating model from data is important, and thus involves a core `solve` function.
+* Separating model from data is important, and this requires a core `solve` function.
 
 Now, when surveying the Gurobi 5.0 example files I discussed [earlier](Beginner-ticdat-origin-story#the-solve-function), there seemed to be a variety of problems that could be addressed. Many of these in fact were features of AMPL that seemed to be lost when using Python instead.
 
