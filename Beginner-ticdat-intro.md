@@ -14,3 +14,4 @@ If you're in the latter camp, then the **Beginner ticdat** section of the wiki i
 Here is a listing of just the **Beginner ticdat** pages.
 
 1. [Origin story](Beginner-ticdat-origin-story) 
+1. [Adding Super Powers](Beginner-ticdat-adding-super-powers)
