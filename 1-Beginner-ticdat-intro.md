@@ -15,4 +15,4 @@ Here is a listing of just the **Beginner ticdat** pages.
 
 1. [Origin story](2-Beginner-ticdat-origin-story) 
 1. [First Example](3-Beginner-ticdat-first-example)
-1. [Command Line Example] (Beginner-ticdat-command-line-example)
+1. [Command Line Example](4-Beginner-ticdat-command-line-example)
