@@ -5,3 +5,13 @@ The next stage in `ticdat` evolution addresses the earlier point - "the satellit
 I suspect that people who are intimidated by `ticdat` are often scared off by this issue. My sense is that I made a pedagogical mistake by omitting the satellite file examples until recently. There is certainly nothing wrong with the satellite file technique. In fact, I have encountered real world situations where I needed to munge the data when reading from .csv or Excel in ways that aren't automatically addressed by `ticdat`, and thus a satellite file of some sort was useful in some capacity. 
 
 I also think that some people are put off by seeing `if __name__ == "__main__":` in an example file. I admit, it looked a little scary the first time I saw it, but this is normal Python. It's backed up by a mountain of [hive mind support](https://www.google.com/search?q=if+__name__+%3D%3D+%22__main__%22&rlz=1C5CHFA_enUS585US585&oq=if+__name__+%3D%3D+%22__main__%22&aqs=chrome..69i57j0l7.3143j0j7&sourceid=chrome&ie=UTF-8). I certainly have no regrets with aligning `ticdat` pedagogy with normal Python, since the advantage of doing so is exactly the massive number of useful hits the Google search yields. 
+
+At any rate, the `diet.py` file here works like this - when run from the command line, the `standard_main` function is called. This function parses the command line arguments, so that if you call
+
+``` diet.py -i diet.xls -o solution.xls```
+
+Then it the exact same thing (with slightly better error messages) launching `dietxls.py`.  Similarly, running
+
+``` diet.py -i diet.db -o solution.db ```
+
+Will do the same thing as `dietsql.py`. The `standard_main` functionality has evolved over the years to be a lot less readable (since it now supports "action functions" as well as `solve`) so I link here to one of the earlier versions of this function.
