@@ -16,3 +16,4 @@ Here is a listing of just the **Beginner ticdat** pages.
 1. [Origin story](2-Beginner-ticdat-origin-story) 
 1. [Initial Example](3-Beginner-ticdat-initial-example)
 1. [Command Line Example](4-Beginner-ticdat-command-line-example)
+1. [Data Integrity Example](5-Beginner-ticdat-data-integrity-example)
