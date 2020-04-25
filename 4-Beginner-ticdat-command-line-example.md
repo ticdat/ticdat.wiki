@@ -1,2 +1,7 @@
 [Initial Example](3-Beginner-ticdat-initial-example)
 # Command Line Example
+The next stage in `ticdat` evolution addresses the earlier point - "the satellite files are so short that one wonders if there is some way to simply avoid them altogether". In fact, there is - it involves adding command line functionality. 
+
+I suspect that people who are intimidated by `ticdat` are perhaps most intimidated by this issue. My sense is that I made a pedagogical mistake by omitting the satellite file examples before now. There is certainly nothing wrong with the satellite file technique. In fact, I have encountered real world situations where I needed to munge the data when reading from .csv or Excel in ways that aren't automatically addressed by `ticdat`, and thus a satellite file of some sort was useful in some capacity. 
+
+I also think that some people are put off by seeing `if __name__ == "__main__":` in an example file. I agree, it looks a little scary, but this is normal Python. It's backed up by a mountain of [hive mind support](https://www.google.com/search?q=if+__name__+%3D%3D+%22__main__%22&rlz=1C5CHFA_enUS585US585&oq=if+__name__+%3D%3D+%22__main__%22&aqs=chrome..69i57j0l7.3143j0j7&sourceid=chrome&ie=UTF-8)
