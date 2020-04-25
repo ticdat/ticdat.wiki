@@ -26,7 +26,7 @@ I have no explicit confirmation of this, but there is a lot of evidence that thi
 
 One of the core design ideas of AMPL is to separate model from data. You first create a single .mod file (short for "model"). This file contains the mathematical logic - essentially the solve function. You then mate the .mod file with a .dat file whose role is to connect to an outside data source, or to hard-code sample data. When running, you launch one of these .mod/.dat pairs.
 
-In the example above `dietmodel.py` is functioning as a .mod file, and the other files are functioning as .dat files. The consistency is too close for me to believe this was completely accidental. To repeat, I see nothing unfair here, as the primary goal is to create a great example sequence, and not to invent something new for novelties sake.
+In the example above `dietmodel.py` is functioning as a .mod file, and the other files are functioning as .dat files. The consistency is too close for me to believe this was completely accidental. That said, I will repeat that I see nothing unfair here, as the primary goal is to create a great example sequence, and not to invent something new for novelties sake.
 
 ### Back on point
 
