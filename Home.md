@@ -1,4 +1,4 @@
-* [Beginner ticdat](Beginner-ticdat-intro)
+* [Beginner ticdat](1-Beginner-ticdat-intro)
 * Just the [FAQs](ticdat-FAQs).
 * [Status and installation](ticdat-status).
 * Naming convention [best practices](ticdat-naming-conventions)
