@@ -17,3 +17,4 @@ Here is a listing of just the **Beginner ticdat** pages.
 1. [Initial Example](3-Beginner-ticdat-initial-example)
 1. [Command Line Example](4-Beginner-ticdat-command-line-example)
 1. [Data Integrity Example](5-Beginner-ticdat-data-integrity-example)
+1. [Pandas and ticdat](6-Beginner-ticdat-pandas-and-ticdat)
