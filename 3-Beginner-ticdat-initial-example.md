@@ -1,6 +1,6 @@
 [Origin story](2-Beginner-ticdat-origin-story) 
 
-# First Example
+# Initial Example
 
 So far, my 2014 self has come to two conclusions.
 
