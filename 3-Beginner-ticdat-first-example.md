@@ -23,7 +23,7 @@ With this in mind, I created the initial  the initial `ticdat` diet example, rep
 * dietsql.py The `ticdat` version of [diet3.py](https://www.gurobi.com/documentation/5.0/examples/node132.html). Reads from a SQLite database file "diet.db" that is expected to be in the working directory, and if the solve works, writes the results back to a "solution.db" SQLite database file.
 * dietxls.py The `ticdat` version of [diet4.py](https://www.gurobi.com/documentation/5.0/examples/node133.html). Reads from an Excel file "diet.xls" that is expected to be in the working directory, and if the solve works, writes the results back to a "solution.xls" Excel file.  
 
-# Its the same, except now its much better
+### Its the same, except now its much better
 
 The following advantages of using `ticdat` are now apparent.
 * The `solve` function is almost completely self-documenting. It requires the `dat` object to have been created by `input_schema`, and, if successfully, it will return an object created by `solution_schema`.
