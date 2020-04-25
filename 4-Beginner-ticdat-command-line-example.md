@@ -14,4 +14,4 @@ Then it the exact same thing (with slightly better error messages) launching `di
 
 ``` diet.py -i diet.db -o solution.db ```
 
-Will do the same thing as `dietsql.py`. The `standard_main` functionality has evolved over the years to be a lot less readable (since it now supports "action functions" as well as `solve`) so I link here to one of the earlier versions of this function.
+Will do the same thing as `dietsql.py`. The `standard_main` functionality has evolved over the years to be a lot less readable (since it now supports "action functions" as well as `solve`) so I link [here](https://github.com/ticdat/ticdat/blob/v0.2.5/ticdat/utils.py#L23) to one of the earlier versions of this function. As you can see, all it does is read the `-i` and `-o` arguments from the command line, and then make a guess as to the file type from the file extension. It looks for duplicates before reading the files (a `TicDat` object cannot represent a duplicated row, so you have to check for duplicates prior to reading - the `PanDat` objects work a little differently). 
