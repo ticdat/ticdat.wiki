@@ -34,3 +34,4 @@ Getting back to the point of the story, the lesson I learned from  this example 
 
 In fact, "steal from smarter people" is a theme of `ticdat`. A lot of its core ideas can be traced back to the design goals of AMPL and OPL, which were put together by truly distinguished computer scientists. This is something to bear in mind when asking yourself "why do I have to learn ticdat?". You're certainly free to achieve these design goals without `import ticdat` in your Python code, but its clearly foolish to eschew the objectives of `ticdat`.
 
+[3-Beginner-ticdat-first-example](First Example)
