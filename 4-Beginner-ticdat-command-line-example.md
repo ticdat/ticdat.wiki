@@ -1,6 +1,6 @@
 [Initial Example](3-Beginner-ticdat-initial-example)
 # Command Line Example
-The next stage in `ticdat` evolution addresses the earlier point - "the satellite files are so short that one wonders if there is some way to simply avoid them altogether". In fact, there is - it involves adding command line functionality. 
+The next stage in `ticdat` evolution addresses the earlier point - "the satellite files are so short that one wonders if there is some way to simply avoid them altogether". In fact, there is such a way - you add a command line interface to the `diet.py` file. 
 
 I suspect that people who are intimidated by `ticdat` are perhaps most intimidated by this issue. My sense is that I made a pedagogical mistake by omitting the satellite file examples before now. There is certainly nothing wrong with the satellite file technique. In fact, I have encountered real world situations where I needed to munge the data when reading from .csv or Excel in ways that aren't automatically addressed by `ticdat`, and thus a satellite file of some sort was useful in some capacity. 
 
