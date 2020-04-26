@@ -17,4 +17,6 @@ Moreover, a big difference between academic and professional data science is the
 
 Luckily, once you have defined your `input_schema`, then `ticdat` makes it relatively easy to define the sanity tests for your input data. To see this, we examine the "real" [diet.py](https://github.com/ticdat/ticdat/blob/master/examples/gurobipy/diet/diet.py) example. Here, you can see that `input_schema` has been enhanced with calls to `add_foreign_key`, `set_data_type` and `add_data_row_predicate`. These subroutines do not prevent the creation of a `TicDat` object with dirty data, but they do enable the data scientist to easily find dirty data using `find_foreign_key_failures`, `find_data_type_failures`, and `find_data_row_failures`, which `diet.py` is doing inside the `solve` subroutine with `assert` statements. 
 
+To read more on this subject, please consult the notebooks [here](https://github.com/ticdat/ticdat/blob/master/examples/gurobipy/diet/ticdat_and_dirty_data.ipynb) and [here](https://github.com/ticdat/ticdat/blob/master/examples/amplpy/diet/ticdat_and_dirty_data.ipynb).
+
 [Pandas and ticdat](6-Beginner-ticdat-pandas-and-ticdat)
