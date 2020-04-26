@@ -19,4 +19,8 @@ Luckily, once you have defined your `input_schema`, then `ticdat` makes it relat
 
 To read more on this subject, please consult the notebooks [here](https://github.com/ticdat/ticdat/blob/master/examples/gurobipy/diet/ticdat_and_dirty_data.ipynb) and [here](https://github.com/ticdat/ticdat/blob/master/examples/amplpy/diet/ticdat_and_dirty_data.ipynb).
 
+### Enframe makes this slick
+
+[Enframe](Enframe-and-ticdat) has actually integrated the dirty data checks into its web-browser GUI. Imagine a user who has a 10,000 record data set with just 4 dirty data records. A `ticdat` app deployed on Enframe will solve this "needle in the haystack" problem quite easily.  The user need only load the data onto Enframe and run the solver (or the "Data Integrity Check" Enframe action) to populate the data integrity sub-schema below.
+
 [Pandas and ticdat](6-Beginner-ticdat-pandas-and-ticdat)
