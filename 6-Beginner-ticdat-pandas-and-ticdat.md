@@ -8,7 +8,7 @@ The examples that have been discussed so far all use `TicDat` data structures. A
 
 ### Choices are great, and pandas is great.
 
-That said, in general choices are great. Specifically `pandas` is great. One of the design goals of `ticdat` was to help data scientists who wanted to code  with Python, but didn't want to learn `pandas`. As it happens, I'm not sure that is a very large audience. For whatever reason, the data scientists I encounter seem more likely to be intimidated by `if __name__ == "__main__"` than by `pandas.DataFrame.join`.  This surprised me, and explains why it took me a little while to create `PanDatFactory`. That said, even before `PanDatFactory` was introduced, `ticdat` functionality was still useful to me for more traditional ML applications, via the `copy_to_pandas` subroutine. 
+That said, in general choices are great. Specifically `pandas` is great. One of the design goals of `ticdat` was to help data scientists who wanted to code  with Python, but didn't want to learn `pandas`. As it happens, I'm not sure that is a very large audience. For whatever reason, the data scientists I encounter seem more likely to be intimidated by `if __name__ == "__main__"` than by `pandas.DataFrame.join`.  This surprised me, and explains why it took me a little while to create `PanDatFactory`. That said, even before `PanDatFactory` was introduced, `ticdat` functionality was still useful for more traditional ML applications, via the `copy_to_pandas` subroutine. 
 
 ### Further reading
 
