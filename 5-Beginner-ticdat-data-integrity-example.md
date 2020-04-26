@@ -25,5 +25,6 @@ To read more on this subject, please consult the notebooks [here](https://github
 
 ![enframe_slick](https://user-images.githubusercontent.com/5625059/80319560-c6b0bd00-87c5-11ea-8ad9-8bd85d0ed4f9.png)
 
+As an aside, the Enframe ticdat app generator completely ignores any command line functionality, so if the [previous section](https://github.com/ticdat/ticdat/wiki/4-Beginner-ticdat-command-line-example) irritated you, you can happily use the satellite file technique and just upload the "pure" engine file.  
 
 [Pandas and ticdat](6-Beginner-ticdat-pandas-and-ticdat)
