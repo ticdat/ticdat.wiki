@@ -23,4 +23,7 @@ To read more on this subject, please consult the notebooks [here](https://github
 
 [Enframe](Enframe-and-ticdat) has actually integrated the dirty data checks into its web-browser GUI. Imagine a user who has a 10,000 record data set with just 4 dirty data records. A `ticdat` app deployed on Enframe will solve this "needle in the haystack" problem quite easily.  The user need only load the data onto Enframe and run the solver (or the "Data Integrity Check" Enframe action) to populate the data integrity sub-schema below.
 
+[enframe_slick](https://user-images.githubusercontent.com/5625059/80319560-c6b0bd00-87c5-11ea-8ad9-8bd85d0ed4f9.png)
+
+
 [Pandas and ticdat](6-Beginner-ticdat-pandas-and-ticdat)
