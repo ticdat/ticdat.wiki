@@ -7,6 +7,8 @@ So let's assume that nobody is afraid of `if __name__ == "__main__"` anymore, an
 
 You probably won't be surprised if I told you that the beginner ticdat example set doesn't address all possible data problems with the diet example. Problems like missing table names, missing field names, and fields out of sequence have been addressed. By what if the "Min Nutrition" is bigger than the "Max Nutrition"? How about if there is more than one "pizza" entry in the foods table? What if there is a row in nutrition quantities which has a "Category" entry that doesn't match up with the categories table?  These are all important data requirements that ought to be validated before the solve process runs.
 
+### This sounds like too much work
+
 A natural reaction to this line of questioning is often "wait, you really want to check all the preconditions of `solve`?". This depends on what you mean by "precondition". If you understand optimization, then you realize that validating whether or not the input data can generate a feasible solution is essentially the same mathematical problem as finding the optimal solution, so obviously we can't go that far. But the sort of sanity checks we describe above are in a very different category. Rather than let the perfect be the enemy of the good, lets perform data checks that are mathematically simple and obvious.
 
 Moreover, a big difference between academic and professional data science is the type of data you encounter. In school, the professor insures you are fed clean data. In business, you have no such guardian. You should expect the people paying you to rely on you to sanity check their data for them. 
