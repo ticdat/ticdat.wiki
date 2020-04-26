@@ -22,6 +22,6 @@ Note that there is no need for a `dietdata.py`, but instead I included a [diet.j
 
 ``` diet.py -i diet.json -o solution.xls ```
 
-will read from `diet.json` and write to the Excel file `solution.xls`. JSON files can be difficult to generate by hand, but the `ticdat` JSON file readers are smart enough to recognize the "list of lists" format shown here, without the requirement of including column names. It can also read from the JSON format that `pandas` uses.
+will read from `diet.json` and write to the Excel file `solution.xls`. JSON files can be difficult to generate by hand, but the `ticdat` JSON file readers are smart enough to recognize the "list of lists" format shown here.`ticdat` can also read from the JSON format that `pandas` uses, which is a little harder to generate by hand.
 
 [Data Integrity Example](5-Beginner-ticdat-data-integrity-example)
