@@ -11,7 +11,9 @@ You probably won't be surprised if I told you that the beginner ticdat example s
 
 A natural reaction to this line of questioning is often "wait, you really want to check all the preconditions of `solve`?". This depends on what you mean by "precondition". If you understand optimization, then you realize that validating whether or not the input data can generate a feasible solution is essentially the same mathematical problem as finding the optimal solution, so obviously we can't go that far. But the sort of sanity checks we describe above are in a very different category. Rather than let the perfect be the enemy of the good, lets perform data checks that are mathematically simple and obvious.
 
-Moreover, a big difference between academic and professional data science is the type of data you encounter. In school, the professor insures you are fed clean data. In business, you have no such guardian. You should expect the people paying you to rely on you to sanity check their data for them. 
+Moreover, a big difference between academic and professional data science is the type of data you encounter. In school, the professor insures you are fed clean data. In business, you have no such guardian. You should expect the people paying you to rely on you to sanity check their data for them. After all, data sets that throw strange exceptions, or that generate infeasible results for inexplicable reasons, are going to be your problem. It behooves you to write some extra code now and thus minimize your workload later.
+
+### ticdat makes this easy
 
 Luckily, once you have defined your `input_schema`, then `ticdat` makes it relatively easy to define the "sanity tests" for your data as well. To see this, we examine the "real" [diet.py](https://github.com/ticdat/ticdat/blob/master/examples/gurobipy/diet/diet.py) example.
 
