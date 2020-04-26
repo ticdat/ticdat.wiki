@@ -26,7 +26,7 @@ With this in mind, I created the initial  the initial `ticdat` diet example, rep
 ### Its the same, except now its much better
 
 The following advantages of using `ticdat` are now apparent.
-* The `solve` function is almost completely self-documenting. It requires the `dat` object to have been created by `input_schema`, and, if successfully, it will return an object created by `solution_schema`.
+* The `solve` function is almost completely self-documenting. It requires the `dat` object to have been created by `input_schema`, and, if successful, it will return an object created by `solution_schema`.
 * The satellite files are reduced to almost nothing. They are **much** shorter than their Gurobi counterparts. This reduction is even more pronounced when you realize the Gurobi examples aren't bothering to write the solution back to the filesystem. In fact, the `ticdat` satellite files are so short that one wonders if there is some way to simply avoid them altogether.
 * The satellite files are far more robust. For example, the columns are actually read from the Excel file, so you don't have to assume column ordering. If you play around with this example, you will find good error messages (or diagnostic warnings) for missing table and field names in both the SQLite database file and Excel file.
 
