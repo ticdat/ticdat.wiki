@@ -8,4 +8,16 @@ schema.set_default_value('table_two', 'Other Field Two', 100)
 ```
  (As an aside, just to make things more clear, I'm not reusing the same field name in the two different tables, but of course I could if I wanted to. I.e. `table_two=[['Field One'], ['Field Two']]` would work as expected).
 
+Now let's make a data object.
+
+```
+dat = schema.TicDat()
+```
+
+Ok, now you probably realize that both `dat.table_one` and `dat.table_two` are empty dictionaries. That said, I can do things to populate these two dictionaries that would flummox a general purpose `dict`. For example, like this
+
+```
+dat.table_one['a', 'b'] = [5, 10]
+```
+
 
