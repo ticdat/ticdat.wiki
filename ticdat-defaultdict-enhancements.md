@@ -14,13 +14,15 @@ Now let's make a data object.
 dat = schema.TicDat()
 ```
 
-Ok, now you probably realize that both `dat.table_one` and `dat.table_two` are empty dictionaries. That said, I can do things to populate these two dictionaries that would flummox a general purpose `dict`. For example, like this
+Ok, now you probably realize that both `dat.table_one` and `dat.table_two` are empty dictionaries. That said, I can do things to populate these two dictionaries that would flummox a general purpose `dict`. 
+
+For example, if I do this
 
 ```
 dat.table_one['a'] = [5, 10]
 ```
 
-And it does the exact same thing as this.
+Then it does the exact same thing as this.
 
 ```
 dat.table_one['a'] = {'Field Two': 5, 'Field Three': 10}
