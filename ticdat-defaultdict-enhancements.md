@@ -1,1 +1,11 @@
 # TicDat DefaultDict And Assignment Enhancements
+
+`TicDat` objects (i.e. objects created by `TicDatFactory`) have enhancements that make writing to them more easy than using a pure dictionary representation of a table. For example, lets make a simple one two table schema.
+```
+schema = TicDatFactory(table_one=[['Field One'], ['Field Two', 'Field Three']], 
+                       table_two=[['Other Field One'], ['Other Field Two']])
+schema.set_default_value('table_two', 'Other Field Two', 100)
+```
+ (As an aside, just to make things more clear, I'm not reusing the same field name in the two different tables, but of course I could if I wanted to).
+
+
