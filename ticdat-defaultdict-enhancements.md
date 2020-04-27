@@ -20,4 +20,10 @@ Ok, now you probably realize that both `dat.table_one` and `dat.table_two` are e
 dat.table_one['a'] = [5, 10]
 ```
 
+And it does the exact same thing as this.
+
+```
+dat.table_one['a'] = {'Field Two': 5, 'Field Three': 10}
+```
+
 
