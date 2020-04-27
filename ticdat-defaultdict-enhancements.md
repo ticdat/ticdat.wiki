@@ -17,7 +17,7 @@ dat = schema.TicDat()
 Ok, now you probably realize that both `dat.table_one` and `dat.table_two` are empty dictionaries. That said, I can do things to populate these two dictionaries that would flummox a general purpose `dict`. For example, like this
 
 ```
-dat.table_one['a', 'b'] = [5, 10]
+dat.table_one['a'] = [5, 10]
 ```
 
 
