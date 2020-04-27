@@ -6,6 +6,6 @@ schema = TicDatFactory(table_one=[['Field One'], ['Field Two', 'Field Three']],
                        table_two=[['Other Field One'], ['Other Field Two']])
 schema.set_default_value('table_two', 'Other Field Two', 100)
 ```
- (As an aside, just to make things more clear, I'm not reusing the same field name in the two different tables, but of course I could if I wanted to).
+ (As an aside, just to make things more clear, I'm not reusing the same field name in the two different tables, but of course I could if I wanted to. I.e. `table_two=[['Field One'], ['Field Two']]` would work as expected).
 
 
