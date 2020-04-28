@@ -14,7 +14,11 @@ Now let's make a data object.
 dat = schema.TicDat()
 ```
 
-Ok, now you probably realize that both `dat.table_one` and `dat.table_two` are empty dictionaries. That said, I can do things to populate these two dictionaries that would flummox a general purpose `dict`. 
+Ok, now you probably realize that both `dat.table_one` and `dat.table_two` are empty dictionaries. That said, I can do things to populate these two dictionaries that would flummox a general purpose `dict`.
+
+### Assignment enhancements 
+
+`ticdat` can intercept the `=` assignment (in certain situations) to make data table population more easy.
 
 For example, if I do this
 
@@ -28,4 +32,19 @@ Then it does the exact same thing as this.
 dat.table_one['a'] = {'Field Two': 5, 'Field Three': 10}
 ```
 
+Remember, `dat.table_one` isn't just a dictionary - its a "dict-of-dicts". So no matter what you do, `dat.table_one['a']` will always be a dictionary (the data row dictionary).  Remember, `dat.table_one['a']['Field Two']` is supposed to be a value, so `dat.table_one['a']` has to be a `dict`. 
+
+So `ticdat` is smart enough to intercept an assignment to the inner dictionary (the data row dictionary) and turn the list `[5, 10]` into the dictionary ` {'Field Two': 5, 'Field Three': 10}`, using the field sequencing you provided when you created the schema. 
+
+Something similar can happen with table_two, which only has one data field. So here, if I do
+
+```
+dat.table_two['b'] = 100
+```
+
+It will do the same thing as 
+
+```
+dat.table_two['b'] = {'Other Field Two': 100}
+```
 
