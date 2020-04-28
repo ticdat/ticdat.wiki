@@ -1,4 +1,4 @@
-# TicDat DefaultDict And Assignment Enhancements
+# TicDat defaultdict And Assignment Enhancements
 
 `TicDat` objects (i.e. objects created by `TicDatFactory`) have enhancements that make writing to them more easy than using a pure dictionary representation of a table. For example, lets make a simple one two table schema.
 ```
