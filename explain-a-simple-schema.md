@@ -38,4 +38,12 @@ _td:{'Quantity': 10}
 _td:{'Min Nutrition': 91, 'Max Nutrition': 300}
 ```
 
-So because foods has a single primary key field, its dictionary is indexed by a single entry. The same is true with categories. Because the nutrition quantities table has two primary key fields, its dictionary is indexed by 2 element tuples. A bit of Python magic that has nothing to do with `ticdat` insures that `dat.nutrition_quantities["ice cream", "fat"]` evaluates the same as `dat.nutrition_quantities[("ice cream", "fat")]`
+So because foods has a single primary key field, its dictionary is indexed by a single entry. The same is true with categories. Because the nutrition quantities table has two primary key fields, its dictionary is indexed by 2 element tuples. A bit of Python magic that has nothing to do with `ticdat` insures that `dat.nutrition_quantities["ice cream", "fat"]` evaluates the same as `dat.nutrition_quantities[("ice cream", "fat")]` but it amounts to the same thing - every key in the nutrition quantities dictionary is a tuple with two entries.
+
+#### duplicated rows.
+
+We have now seen how the primary key fields organize what type of dictionaries are created. One aspect of  dictionaries is that each key be unique. Thus, once an `input_schema.TicDat` object has been created, there is only one possible evaluation for `dat.foods["fries"]`. This is why there is no `TicDatFactory.find_duplicates` function. You cannot check for duplicated rows after the data has been loaded into a `TicDat` object. You can, however, look for duplicates before reading in the data, using routines like `TicDatFactory.csv.find_duplicates` or `TicDatFactory.xls.find_duplicates`. 
+
+A `PanDatFactory` works a little differently with row duplication, since the attributes of a `PanDat` object are `pandas.DataFrame` objects, and not dictionaries. As a result, there is a `PanDatFactory.find_duplicates` subroutine, but there are no subroutines like `PanDatFactory.csv.find_duplicates`.
+
+For a deeper dive into duplicated rows specifically, and dirty data in general, please see the notebooks [here](https://github.com/ticdat/ticdat/blob/master/examples/gurobipy/diet/ticdat_and_dirty_data.ipynb) and [here](https://github.com/ticdat/ticdat/blob/master/examples/amplpy/diet/ticdat_and_dirty_data.ipynb).
