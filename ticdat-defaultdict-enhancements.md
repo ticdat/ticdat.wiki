@@ -18,7 +18,7 @@ Ok, now you probably realize that both `dat.table_one` and `dat.table_two` are e
 
 ### Assignment enhancements 
 
-`ticdat` can intercept the `=` assignment (in certain situations) to make data table population more easy.
+`ticdat` can intercept the `=` assignment (in certain situations) to make data table population easier.
 
 For example, if I do this
 
