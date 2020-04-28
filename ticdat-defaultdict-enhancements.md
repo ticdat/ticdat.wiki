@@ -67,7 +67,7 @@ dat = schema.TicDat()
 dat.table_one['c']['Field Two'] = 12
 ```
 
-Its  a little more complicated then it looks. Since `table_one` is initialized to be empty, then there is no data row to be referenced with `dat.table_one['c']` (because `c` is not one of the keys of the initially empty dictionary that is `dat.table_one`). So, in default dictionary style, it creates that row, initializes it with the default values, and then performs the assignment. In other words, there is an "missing line" that `ticdat` implements for you, so that you result is the same as if you did this
+Its  a little more complicated then it looks. Since `table_one` is initialized to be empty, then there is no data row to be referenced with `dat.table_one['c']` (because `c` is not one of the keys of the initially empty dictionary that is `dat.table_one`). So, in default dictionary style, it creates that row, initializes it with the default values, and then performs the assignment. In other words, there is an "missing line" that `ticdat` implements for you, so that your result is the same as if you did this
 
 ```
 dat = schema.TicDat()
@@ -90,11 +90,11 @@ dat.table_two['d'] = {'Other Field Two': 0}
 dat.table_two['d']['Other Field Two'] += 100
 ```
 
-But bear in mind, there is nothing "special" about the single data field table with respect to the use of default values to implement default dict functionality. For example, 
+That said, because table_two has one data field, it's  tempting to try the following.
 
 ```
 dat = schema.TicDat()
 dat.table_two['d'] += 100
 ```
 
-does **NOT** work, although I admit it would be handy if it did. There is probably some way I can make it work, but it hasn't yet been important to me to try.
+This does **NOT** work, although I admit it would be handy if it did. There is probably some way I can make it work, but it hasn't yet been important to me to try.
