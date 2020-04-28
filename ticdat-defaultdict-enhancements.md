@@ -48,3 +48,5 @@ It will do the same thing as
 dat.table_two['b'] = {'Other Field Two': 100}
 ```
 
+At this point, you probably have guessed that  `dat.table_two['b'] =[100]` also works.
+
