@@ -89,3 +89,12 @@ dat = schema.TicDat()
 dat.table_two['d'] = {'Other Field Two': 0}
 dat.table_two['d']['Other Field Two'] += 100
 ```
+
+But bear in mind, there is nothing "special" about the single data field table with respect to the use of default values to implement default dict functionality. For example, 
+
+```
+dat = schema.TicDat()
+dat.table_two['d'] += 100
+```
+
+does **NOT** work, although I admit it would be handy if it did. 
