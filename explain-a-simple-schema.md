@@ -30,7 +30,7 @@ If you run this in a notebook, the result looks like this.
 _td:{'Cost': 1.89}
 ```
 
-This is `ticdat` telling you that `dat.foods["fries"]` is itself a dictionary (a special kind of dictionary, but still) with key "Cost" and value 1.89.  Similarly, we can compute the following evaluations.
+This is `ticdat` telling you that `dat.foods["fries"]` is itself a dictionary (a special kind of dictionary, but just a dictionary) with key "Cost" and value 1.89.  Similarly, we can compute the following evaluations.
 ```
 >>> dat.nutrition_quantities["ice cream", "fat"]
 _td:{'Quantity': 10}
