@@ -32,7 +32,7 @@ Then it does the exact same thing as this.
 dat.table_one['a'] = {'Field Two': 5, 'Field Three': 10}
 ```
 
-Remember, `dat.table_one` isn't just a dictionary - its a "dict-of-dicts". So no matter what you do, `dat.table_one['a']` will always be a dictionary (the data row dictionary).  Remember, `dat.table_one['a']['Field Two']` is supposed to be a value, so `dat.table_one['a']` has to be a dictionary.
+Remember, `dat.table_one` isn't just a dictionary - its a "dict-of-dicts". So no matter what you do, `dat.table_one['a']` will always be a dictionary (the data row dictionary). At the end of the day, `dat.table_one['a']['Field Two']` is supposed to be a value, so `dat.table_one['a']` has to be a dictionary.
 
 So `ticdat` is smart enough to intercept an assignment to the inner dictionary (the data row dictionary) and turn the list `[5, 10]` into the dictionary ` {'Field Two': 5, 'Field Three': 10}`, using the field sequencing you provided when you created the schema. 
 
