@@ -19,5 +19,22 @@ So, for example, the categories table has two data fields and one primary key fi
 import diet
 dat = diet.input_schema.json.create_tic_dat("diet.json")
 ```
+
+Then I can look up an entry in the `dat.foods` like this.
+```
+ dat.foods["fries"]
+```
  
+If you run this in a notebook, the result looks like this.
+```
+_td:{'Cost': 1.89}
+```
+
+This is `ticdat` telling you that `dat.foods["fries"]` is itself a dictionary (a special kind of dictionary, but still) with key "Cost" and value 1.89.  Similarly, we can compute the following evaluations.
+```
+>>> dat.nutrition_quantities["ice cream", "fat"]
+_td:{'Quantity': 10}
+>>> dat.categories["protein"]
+_td:{'Min Nutrition': 91, 'Max Nutrition': 300}
+```
 
