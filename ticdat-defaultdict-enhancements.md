@@ -52,6 +52,40 @@ Here, `ticdat` is intercepting the assignment to the data row dictionary, and si
 At this point, you probably have guessed that  `dat.table_two['b'] = [100]` also works. All three assignment options result in 
 
 ```
-dat.table_two['b']["Other Field"] == 100
+dat.table_two['b']["Other Field Two"] == 100
 ```
 evaluating to `True`.
+
+### Default values
+
+First, lets remember that `ticdat` uses a default-default of 0 for data fields. So the schema defined above has a default value of 100 for "Other Field Two" and 0 for "Field Two" and "Field Three". `ticdat` can use these to populate the data table dictionaries as if they were similar the `collections.defaultdict` that comes with Python. 
+
+For example, what happens when we do this?
+
+```
+dat = schema.TicDat()
+dat.table_one['c']['Field Two'] = 12
+```
+
+Its  a little more complicated then it looks. Since `table_one` is initialized to be empty, then there is no data row to be referenced with `dat.table_one['c']` (because `c` is not one of the keys of `dat.table_one`). So, in default dictionary style, it creates that row, initializes it with the default values, and then performs the assignment. In other words, there is an "missing line" that `ticdat` implements for you, so that you result is the same as if you did this
+
+```
+dat = schema.TicDat()
+dat.table_one['c'] = {'Field Two': 0, 'Field Three': 0} # missing line that ticdat infers you need 
+dat.table_one['c']['Field Two'] = 12
+```
+
+Something similar can happen when we do this
+
+```
+dat = schema.TicDat()
+dat.table_two['d']['Other Field Two'] += 100
+```
+
+This is the equivalent of this
+
+```
+dat = schema.TicDat()
+dat.table_two['d'] = {'Other Field Two': 0}
+dat.table_two['d']['Other Field Two'] += 100
+```
