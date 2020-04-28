@@ -13,6 +13,8 @@ What's going on here? We're defining a schema with three tables, and 8 fields sp
   * The first sub list defines the primary key fields. 
   * The second sub list defines the data fields.
 
+### Organizing The Dictionaries 
+
 So, for example, the categories table has two data fields and one primary key field. If I navigate to [this](https://github.com/ticdat/ticdat/tree/master/examples/beginner_ticdat/command_line_example) example and do the following.
 
 ```
@@ -40,7 +42,7 @@ _td:{'Min Nutrition': 91, 'Max Nutrition': 300}
 
 So because foods has a single primary key field, its dictionary is indexed by a single entry. The same is true with categories. Because the nutrition quantities table has two primary key fields, its dictionary is indexed by 2 element tuples. A bit of Python magic that has nothing to do with `ticdat` insures that `dat.nutrition_quantities["ice cream", "fat"]` evaluates the same as `dat.nutrition_quantities[("ice cream", "fat")]` but it amounts to the same thing - every key in the nutrition quantities dictionary is a tuple with two entries.
 
-#### duplicated rows.
+#### Duplicated Rows.
 
 We have now seen how the primary key fields organize what type of dictionaries are created. One aspect of  dictionaries is that each key be unique. Thus, once an `input_schema.TicDat` object has been created, there is only one possible evaluation for `dat.foods["fries"]`. This is why there is no `TicDatFactory.find_duplicates` function. You cannot check for duplicated rows after the data has been loaded into a `TicDat` object. You can, however, look for duplicates before reading in the data, using routines like `TicDatFactory.csv.find_duplicates` or `TicDatFactory.xls.find_duplicates`. 
 
