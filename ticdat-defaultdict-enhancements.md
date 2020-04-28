@@ -67,7 +67,7 @@ dat = schema.TicDat()
 dat.table_one['c']['Field Two'] = 12
 ```
 
-Its  a little more complicated then it looks. Since `table_one` is initialized to be empty, then there is no data row to be referenced with `dat.table_one['c']` (because `c` is not one of the keys of `dat.table_one`). So, in default dictionary style, it creates that row, initializes it with the default values, and then performs the assignment. In other words, there is an "missing line" that `ticdat` implements for you, so that you result is the same as if you did this
+Its  a little more complicated then it looks. Since `table_one` is initialized to be empty, then there is no data row to be referenced with `dat.table_one['c']` (because `c` is not one of the keys of the initially empty dictionary that is `dat.table_one`). So, in default dictionary style, it creates that row, initializes it with the default values, and then performs the assignment. In other words, there is an "missing line" that `ticdat` implements for you, so that you result is the same as if you did this
 
 ```
 dat = schema.TicDat()
