@@ -13,4 +13,11 @@ What's going on here? We're defining a schema with three tables, and 8 fields sp
   * The first sub list defines the primary key fields. 
   * The second sub list defines the data fields.
 
+So, for example, the categories table has two data fields and one primary key field. If I navigate to [this](https://github.com/ticdat/ticdat/tree/master/examples/beginner_ticdat/command_line_example) example and do the following.
+
+```
+import diet
+dat = diet.input_schema.json.create_tic_dat("diet.json")
+```
+ 
 
