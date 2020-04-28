@@ -49,5 +49,9 @@ dat.table_two['b'] = {'Other Field Two': 100}
 ```
 Here, `ticdat` is intercepting the assignment to the data row dictionary, and since this dictionary is supposed to have one entry anyway, it knows what to do with the number 100.  Again, because of how you defined the schema, then `dat.table_two['b']` must be a dictionary with one key (the field name `'Other Field Two'`) and one value (whatever value `'Other Field Two'` takes on for this row). So its not risky to intercept the assignment here and see that the number 100 is intended to populate the single data field.
 
-At this point, you probably have guessed that  `dat.table_two['b'] = [100]` also works. 
+At this point, you probably have guessed that  `dat.table_two['b'] = [100]` also works. All three assignment options result in 
 
+```
+dat.table_two['b']["Other Field"] == 100
+```
+evaluating to `True`.
