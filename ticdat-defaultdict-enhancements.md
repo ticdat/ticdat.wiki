@@ -97,4 +97,4 @@ dat = schema.TicDat()
 dat.table_two['d'] += 100
 ```
 
-does **NOT** work, although I admit it would be handy if it did. 
+does **NOT** work, although I admit it would be handy if it did. There is probably some way I can make it work, but it hasn't yet been important to me to try.
