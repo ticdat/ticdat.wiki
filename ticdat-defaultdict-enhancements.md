@@ -1,6 +1,6 @@
 # TicDat defaultdict and Assignment Enhancements
 
-`TicDat` objects (i.e. objects created by `TicDatFactory`) have enhancements that make writing to them more easy than using a pure dictionary representation of a table. For example, lets make a simple one two table schema.
+`TicDat` objects (i.e. objects created by `TicDatFactory`) have enhancements that make table population easier than with a pure dictionary representation of a table. For example, lets make a simple two table schema.
 ```
 schema = TicDatFactory(table_one=[['Field One'], ['Field Two', 'Field Three']], 
                        table_two=[['Other Field One'], ['Other Field Two']])
