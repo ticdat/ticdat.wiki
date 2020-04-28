@@ -38,3 +38,4 @@ _td:{'Quantity': 10}
 _td:{'Min Nutrition': 91, 'Max Nutrition': 300}
 ```
 
+So because foods has a single primary key field, its dictionary is indexed by a single entry. The same is true with categories. Because the nutrition quantities table has two primary key fields, its dictionary is indexed by 2 element tuples. A bit of Python magic that has nothing to do with `ticdat` insures that `dat.nutrition_quantities["ice cream", "fat"]` evaluates the same as `dat.nutrition_quantities[("ice cream", "fat")]`
