@@ -1,4 +1,4 @@
-The way schemas are created in `ticdat` is important enough to merit its own deep dive. Lets look at this
+The way schemas are created in `ticdat` is important enough to merit its own deep dive. Consider this example.
 
 ```
 input_schema = TicDatFactory (
