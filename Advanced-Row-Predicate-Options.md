@@ -46,4 +46,4 @@ input_schema.add_data_row_predicate(
     predicate_kwargs_maker = make_kwargs_for_advanced_integrity_checks
 )
 ```
-Here we demonstrate how a single pre-processing function ('make_kwargs_for_advanced_integrity_checks') can be reused by different row predicates without being called more than once. When `input_schema.find_data_row_failures` is called, the result of calling `make_kwargs_for_advanced_integrity_checks(dat)` just one time will be  used for both the `table_one` and `table_two` checks.
+Here we demonstrate how a single pre-processing function (`make_kwargs_for_advanced_integrity_checks`) can be reused by different row predicates without being called more than once. When `input_schema.find_data_row_failures` is called, the result of calling `make_kwargs_for_advanced_integrity_checks(dat)` just one time will be  used for both the `table_one` and `table_two` checks.
