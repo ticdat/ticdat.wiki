@@ -26,7 +26,8 @@ This example also demonstrates how `predicate_failure_response = "Error Message"
 ### Example two
 ```
 def make_kwargs_for_advanced_integrity_checks(dat):
-    # code here that builds an elaborate data structure in the pre_processed_dat object
+    # code here that builds an elaborate data structure in the pre_processed_dat object 
+    # lets assume this function is somewhat time consuming
     return {"pre_processed_dat": pre_processed_dat}
 def table_one_check_with_advanced_integrity(dat, pre_processed_dat):
     # code here to set the rtn boolean
@@ -39,4 +40,10 @@ input_schema.add_data_row_predicate(
     predicate=table_one_check_with_advanced_integrity,
     predicate_kwargs_maker = make_kwargs_for_advanced_integrity_checks
 )
+input_schema.add_data_row_predicate(
+    "table_two", predicate_name="Table Two Check",
+    predicate=table_two_check_with_advanced_integrity,
+    predicate_kwargs_maker = make_kwargs_for_advanced_integrity_checks
+)
 ```
+Here we demonstrate how a single pre-processing function ('make_kwargs_for_advanced_integrity_checks') can be reused by different row predicates without being called more than once. When `input_schema.find_data_row_failures` is called, the result of calling `make_kwargs_for_advanced_integrity_checks(dat)` just one time will be  used for both the `table_one` and `table_two` checks.
