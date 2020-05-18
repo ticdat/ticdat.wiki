@@ -22,7 +22,7 @@ input_schema.add_data_row_predicate(
 
 The function `make_kwargs_for_min_max_check` will be called exactly once per call to `input_schema.find_data_row_failures`.  The dict returned by `make_kwargs_for_min_max_check` is in turn unpacked for each call to  `min_max_predicate` (which is done once for each row of the categories table).
 
-This example also demonstrates how `predicate_failure_response = "Error Message"` works.  The `min_max_predicate` function returns `True` (the one and only Python `True`) if the row is clean and an error message string if its dirty. 
+This example also demonstrates how `predicate_failure_response = "Error Message"` works.  The `min_max_predicate` function returns `True` (the one and only Python `True`) if the row is clean and an error message string if its dirty.  The row specific error message string is then returned by future calls to `find_data_row_failures` (and of course woven into Enframe's GUI).
 ### Example two
 ```
 def make_kwargs_for_advanced_integrity_checks(dat):
