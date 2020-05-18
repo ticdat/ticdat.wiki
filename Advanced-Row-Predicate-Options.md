@@ -1,0 +1,1 @@
+The `add_data_row_predicate` and `find_data_row_failures` functions  have advanced functionality that is difficult to properly describe in a docstring, hence the need for this supporting wiki page.
