@@ -1,6 +1,7 @@
 The `add_data_row_predicate` and `find_data_row_failures` functions  have advanced functionality that is difficult to properly describe in a docstring, hence the need for this supporting wiki page.
 
-Consider the following example
+### Example 1
+
 ```
 def make_kwargs_for_min_max_check(dat):
     full_parameters = input_schema.create_full_parameters_dict(dat)
@@ -13,11 +14,30 @@ def min_max_predicate(row, min_adjuster):
     return f"Min Nutrtion of {row['Min Nutrition'] * min_adjuster} is bigger than {row['Max Nutrition']}"
 input_schema.add_data_row_predicate(
     "categories", predicate_name="Min Max Check",
-    predicate=lambda row, min_adjuster: row["Max Nutrition"] >=
-                                        row["Min Nutrition"] * min_adjuster,
+    predicate=min_max_predicate,
     predicate_kwargs_maker = make_kwargs_for_min_max_check,
     predicate_failure_response = "Error Message" # indicating that this is a non-typical predicate
 )
 ```
 
-The function `make_kwargs_for_min_max_check` will be called exactly once per call to `input_schema.find_data_row_failures` to create the `kwargs` dict this is in turn unpacked when `predicate` is called.
+The function `make_kwargs_for_min_max_check` will be called exactly once per call to `input_schema.find_data_row_failures`.  The dict returned by `make_kwargs_for_min_max_check` is in turn unpacked for each call to  `min_max_predicate` (which is done once for each row of the categories table).
+
+In addition
+
+### Example two
+```
+def make_kwargs_for_advanced_integrity_checks(dat):
+    # code here that builds an elaborate data structure in the pre_processed_dat object
+    return {"pre_processed_dat": pre_processed_dat}
+def table_one_check_with_advanced_integrity(dat, pre_processed_dat):
+    # code here to set the rtn boolean
+    return rtn
+def table_two_check_with_advanced_integrity(dat, pre_processed_dat):
+    # code here to set the rtn boolean
+    return rtn
+input_schema.add_data_row_predicate(
+    "table_one", predicate_name="Table One Check",
+    predicate=table_one_check_with_advanced_integrity,
+    predicate_kwargs_maker = make_kwargs_for_advanced_integrity_checks
+)
+```
