@@ -2,7 +2,6 @@ The `add_data_row_predicate` and `find_data_row_failures` functions  have advanc
 
 Consider the following example
 ```
-```
 def make_kwargs_for_min_max_check(dat):
     full_parameters = input_schema.create_full_parameters_dict(dat)
     return {"min_adjuster": full_parameters["Minimum Nutrition Adjustment Factor"]}
