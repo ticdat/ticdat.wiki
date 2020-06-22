@@ -7,7 +7,7 @@
 
 Semantically, `nan` is similar  to NULL in this important (and sometimes confusing) way. 
 * In Python, there is no way to get something like `float("nan") == float("nan")` to evaluate to `True`. 
-* In SQL, similarly, NULL data cells will behave as if they are not equal to each other with respect to joins. 
+* In SQL, similarly, NULL data cells will behave as if they are not equal to each other with respect to joins or other field comparison logical checks.
 
 ## ticdat specific issues. 
 
