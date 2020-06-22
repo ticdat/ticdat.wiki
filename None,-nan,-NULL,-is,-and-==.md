@@ -11,7 +11,7 @@ NULL is similar to `nan`  in this important (and sometimes confusing) way.
 
 ## ticdat specific issues. 
 
-`ticdat` lets you define a field type as `nullable=True` with `set_data_type`. If this field contains `None`, and `nullable=False`, then a data type failure is reported. Assuming you have `pandas` installed, then a value of `nan` will be flagged as an error for a `nullable=False` field. 
+`ticdat` lets you define a field type as `nullable=True` with `set_data_type`. If this field contains `None`, and `nullable=False`, then a data type failure is reported. Assuming you have `pandas` installed, then a value of `nan` will also be flagged as an error for a `nullable=False` field. 
 
 `TicDatFactory` readers consistently create `None` when reading NULL in a database. `PanDatFactory` readers will follow the behavior of `pandas`, which is to create `nan` for PostGres (and also csv) and `None` for SQLite.
 
