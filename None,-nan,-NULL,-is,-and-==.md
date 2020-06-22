@@ -5,7 +5,7 @@
 * NULL - this is a [SQL keyword](https://en.wikipedia.org/wiki/Null_(SQL)). It has no direct representation in Python, and thus you might end up with `None` or `nan` depending on what you are doing. 
     * `pandas` is especially fond of using `nan` instead of `None`. The more generic `pandas.isnull` routine will nicely return `True` for both `nan` and `None`. 
 
-`nan` is similar  to NULL in this important (and sometimes confusing) way. 
+NULL is similar to `nan`  in this important (and sometimes confusing) way. 
 * In Python, there is no way to get something like `float("nan") == float("nan")` to evaluate to `True`. 
 * In SQL, similarly, NULL data cells will behave as if they are not equal to each other with respect to joins or other field comparison logical checks.
 
