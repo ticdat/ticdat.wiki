@@ -25,7 +25,18 @@ In general `ticdat` plays nicely with NULL in the following ways. At least, most
   * `None` or `nan` is `pandas` dependent - for csv and Postgres, `nan` is used consistently.
   * `find_duplicates` can flagging duplicate rows in a `pan_dat` object if a primary key field is nullable and the `nan` is repeated. (This is because of `pandas` treating `nan` in a `None` like manner instead of a NULL like manner)
   *  `find_foreign_key_failures` will not consider it an error if a child table is connecting to a parent table via `nan`. (Again, because of `pandas` treating `nan` more like `None` than NULL).
-  
+
+In general, `nan` used as a flagging value (i.e. with primary or foreign keys) works fine with `PanDatFactory` but it is a bad idea for `TicDatFactory`. This is because `nan` makes for a terrible Python dictionary key entry, and `TicDat` is based on Python dictionaries. Re:less of `ticdat`, whether or not `nan` can be found in a dictionary is based on whether its the "same nan" or not. (See next section).
+
+## is vs == and what it means for ticdat
+
+* `is` is a Python keyword that indicates whether or not two objects are the same object. It uses the `id` builtin function. 
+* `==` is used for an equality check. By default, it will give the same result as `is`, but there many important ways in which `==` evaluates True when `is` evaluates False.
+  * The Python containers such as dicts, lists, tuples and sets. Two dictionaries can be different objects (and thus changing one will not change the other) but still evaluate to as being `==` if they have matching keys and values. Similar logic applies to sets, tuples  and lists.
+  *  Numbers and strings can often be `==` while failing `is`. 
+* You're generally making a mistake if you're using `is` with numbers and strings - and for that matter, you probably should try not to use `is` at all.
+
+
 
 
 
