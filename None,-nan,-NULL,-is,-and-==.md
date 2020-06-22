@@ -23,10 +23,10 @@ In general `ticdat` plays nicely with NULL in the following ways. (At least, mos
    * `find_foreign_key_failures` will not consider it an error if a child table is connecting to a parent table via `None`. (**Beware**, not true for `nan`).
 * `PanDatFactory`
   * `None` or `nan` is `pandas` dependent - for csv and Postgres, `nan` is used consistently.
-  * `find_duplicates` can flagging duplicate rows in a `pan_dat` object if a primary key field is nullable and the `nan` is repeated. (This is because of `pandas` treating `nan` in a `None` like manner instead of a NULL like manner)
+  * `find_duplicates` can flag duplicate rows in a `pan_dat` object if a primary key field is nullable and the `nan` is repeated. (This is because of `pandas` treating `nan` in a `None` like manner instead of a NULL like manner)
   *  `find_foreign_key_failures` will not consider it an error if a child table is connecting to a parent table via `nan`. (Again, because of `pandas` treating `nan` more like `None` than NULL).
 
-In general, `nan` used as a flagging value (i.e. with primary or foreign keys) works fine with `PanDatFactory` but it is a bad idea for `TicDatFactory`. This is because `nan` makes for a terrible Python dictionary key entry, and `TicDat` is based on Python dictionaries. Re:less of `ticdat`, whether or not `nan` can be found in a dictionary is based on whether its the "same nan" or not. (See next section).
+In general, `nan` used as a flagging value (i.e. with primary or foreign keys) works fine with `PanDatFactory` but it is a bad idea for `TicDatFactory`. This is because `nan` makes for a terrible Python dictionary key entry, and `TicDat` is based on Python dictionaries. (See next section).
 
 ## is vs == and what it means for ticdat
 
