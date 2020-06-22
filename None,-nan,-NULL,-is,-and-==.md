@@ -32,9 +32,9 @@ In general, `nan` used as a flagging value (i.e. with primary or foreign keys) w
 
 * `is` is a Python keyword that indicates whether or not two objects are the same object. It uses the `id` builtin function. 
 * `==` is used for an equality check. By default, it will give the same result as `is`, but there many important ways in which `==` evaluates True when `is` evaluates False.
-  * The Python containers such as dicts, lists, tuples and sets. Two dictionaries can be different objects (and thus changing one will not change the other) but still evaluate to as being `==` if they have matching keys and values. Similar logic applies to sets, tuples  and lists.
+  * The Python containers such as dicts, lists, tuples and sets. Two dictionaries can be different objects (and thus changing one will not change the other) but still evaluate as being `==` if they have matching keys and values. Similar logic applies to sets, tuples  and lists.
   *  Numbers and strings can often be `==` while failing `is`. 
-* You're generally making a mistake if you're using `is` with numbers and strings - and for that matter, you probably should try not to use `is` at all.
+* You're generally making a mistake if you're using `is` with numbers and strings - and for that matter, you probably should try not to use `is` at all. However, `is` needs to be on your radar because of the way Python containers, particularly dictionaries, work, as we will discuss below.
 
 The `is` vs `==` distinction is relevant to `TicDat` objects, which are based on dictionaries. When a dictionary looks up a key, it will match if either `is` or `==` is true. This creates extra confusion with `nan`, since (unlike `None`) there is more than one `nan`. That is `float("nan") is float("nan")` evaluates to `False`. As a result, a Python dictionary (and thus a `TicDat` table) can have more than one `nan` key - this will appear to violate the rule that keys aren't duplicated, but its based on this convergence of Python details.
 
