@@ -18,12 +18,12 @@ Semantically, `nan` is similar  to NULL in this important (and sometimes confusi
 In general `ticdat` plays nicely with NULL in the following ways. At least, most data scientists will probably consider this correct behavior - a real database nerd will likely disagree.
 
 *  `TicDatFactory`
- * `None` maps onto NULL for reading/writing. 
- * `find_duplicates` can flagging duplicate rows in a database if a primary key field is nullable and the NULL is repeated. (Since `TicDatFactory`, the `find_duplicates` takes a database connection and not a `dat` object as the argument, but it is a low-SQL implementation that converts to `None` before looking for duplications).
- * `find_foreign_key_failures` will not consider it an error if a child table is connecting to a parent table via `None`.
+  * `None` maps onto NULL for reading/writing. 
+  * `find_duplicates` can flagging duplicate rows in a database if a primary key field is nullable and the NULL is repeated. (Since `TicDatFactory`, the `find_duplicates` takes a database connection and not a `dat` object as the argument, but it is a low-SQL implementation that converts to `None` before looking for duplications).
+  * `find_foreign_key_failures` will not consider it an error if a child table is connecting to a parent table via `None`.
 * `PanDatFactory`
- * `None` or `nan` is `pandas` dependent - for csv and Postgres, `nan` is used consistently.
- * `find_duplicates` can flagging duplicate rows in a `pan_dat` object if a primary key field is nullable and the `nan` is repeated.
+  * `None` or `nan` is `pandas` dependent - for csv and Postgres, `nan` is used consistently.
+  * `find_duplicates` can flagging duplicate rows in a `pan_dat` object if a primary key field is nullable and the `nan` is repeated.
   
 
 
