@@ -45,7 +45,7 @@ d = {x:1}
 x in d and (float("nan") not in d)
 ```
 
-Thus, it's possible for a  Python dictionary (and thus a `TicDat` table) to have  `nan` key  and thus appears to violate the rule that keys aren't duplicated.
+Thus, it's possible for a  Python dictionary (and thus a `TicDat` table) to have more than one `nan` key  and thus appears to violate the rule that keys aren't duplicated.
 
 ```
 d[float("nan")] = "oops"
