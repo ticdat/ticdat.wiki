@@ -23,7 +23,8 @@ In general `ticdat` plays nicely with NULL in the following ways. At least, most
    * `find_foreign_key_failures` will not consider it an error if a child table is connecting to a parent table via `None`.
 * `PanDatFactory`
   * `None` or `nan` is `pandas` dependent - for csv and Postgres, `nan` is used consistently.
-  * `find_duplicates` can flagging duplicate rows in a `pan_dat` object if a primary key field is nullable and the `nan` is repeated.
+  * `find_duplicates` can flagging duplicate rows in a `pan_dat` object if a primary key field is nullable and the `nan` is repeated. (This is because of the way `pandas` works)
+  *  `find_foreign_key_failures` will not consider it an error if a child table is connecting to a parent table via `nan`.
   
 
 
