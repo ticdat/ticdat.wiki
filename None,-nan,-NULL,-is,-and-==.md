@@ -7,6 +7,7 @@
 
 NULL is similar to `nan`  in this important (and sometimes confusing) way. 
 * In Python, `float("nan") == float("nan")` (and all its equivalents) will evaluate to `False`. 
+  * To make life even more fun, `pandas` has some special code to treat `nan` more like `None` for things like `DataFrame` based joins and duplicate checking.
 * In SQL, similarly, NULL data cells will behave as if they are not equal to each other with respect to joins or other field comparison logical checks.
 
 ## ticdat specific issues. 
