@@ -52,7 +52,7 @@ d[float("nan")] = "oops"
 len(d) == 2
 ```
 
-The bottom line - just don't put `nan` in your `TicDat` primary key entries (and also don't use it for foreign key references with `TicDatFactory`). Its fine with `PanDat`/`PanDatFactory` (where `nan` occurs naturally and `pandas` has code to handle it). With `TicDat`/`TicDatFactory`, flagging with `nan` can create troubles, and should be avoided. In general, `nan` won't pop up with `TicDatFactory... but I am tracking a bug long these lines with  `PanDatFactory.copy_to_ticdat` [here](https://github.com/ticdat/ticdat/issues/97).
+The bottom line - just don't put `nan` in your `TicDat` primary key entries (and also don't use it for foreign key references with `TicDatFactory`). Its fine with `PanDat`/`PanDatFactory` (where `nan` occurs naturally and `pandas` has code to handle it). With `TicDat`/`TicDatFactory`, flagging with `nan` can create troubles, and should be avoided. In general, `nan` won't pop up with `TicDatFactory`... but I am tracking a known bug along these lines with  `PanDatFactory.copy_to_ticdat` [here](https://github.com/ticdat/ticdat/issues/97).
 
 
 
