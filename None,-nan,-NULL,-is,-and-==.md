@@ -6,7 +6,7 @@
     * `pandas` is especially fond of using `nan` instead of `None`. The more generic `pandas.isnull` routine will nicely return `True` for both `nan` and `None`. 
 
 NULL is similar to `nan`  in this important (and sometimes confusing) way. 
-* In Python, there is no way to get something like `float("nan") == float("nan")` to evaluate to `True`. 
+* In Python, `float("nan") == float("nan")` (and all its equivalents) will evaluate to `False`. 
 * In SQL, similarly, NULL data cells will behave as if they are not equal to each other with respect to joins or other field comparison logical checks.
 
 ## ticdat specific issues. 
