@@ -15,7 +15,7 @@ Semantically, `nan` is similar  to NULL in this important (and sometimes confusi
 
 `TicDatFactory` readers consistently create `None` when reading NULL in a database. `PanDatFactory` readers will follow the behavior of `pandas`, which is to create `nan` for PostGres and `None` for SQLite.
 
-In general `ticdat` plays nicely with NULL in the following ways. At least, most data scientists will probably consider this correct behavior - a real database nerd will likely disagree.
+In general `ticdat` plays nicely with NULL in the following ways. (At least, most data scientists will probably consider this correct behavior - a real database nerd will likely disagree.)
 
 *  `TicDatFactory`
    * `None` maps onto NULL for reading/writing. 
