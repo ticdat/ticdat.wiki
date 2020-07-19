@@ -25,7 +25,7 @@ pip install git+https://github.com/ticdat/ticdat.git@v0.2.19
 Or for an internal version.
 
 ```
-pip install git+https://github.com/ticdat/ticdat.git@0.2.19.3
+pip install git+https://github.com/ticdat/ticdat.git@0.2.19.5
 ```
 
 Or if you're more brave and know the commit SHA you want
