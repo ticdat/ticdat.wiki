@@ -4,9 +4,7 @@ Enframe can support basic packages via the Ticdat upload button shown [here](Enf
 
 A package is the highest level of code abstraction in Python. Technically, every .py file is itself a module. A package is a directory that allows a collection of .py files to be organized into a directory and to function as if it was a single, large, .py file (more specifically, an entire directory of files can present as a module).
 
-Packages like `pandas` or `ticdat` itself are given additional code so that they can be installed via `pip` commands and distributed as .whl (aka "wheel") files. Rather than ask data scientists to go through these additional steps, the Enframe Ticdat upload only looks for a .zip file that has archived the package directory.
-
-### Specific steps
+### More details on package building
 
 Put your .py files into a directory that has your package name. Be sure to add a `__init__.py` file that exposes the required components. An example of such a file, for a package named "diet_simple_package" that had the files "schemas.py" and "solve_code.py" would be as follows.
 ```
@@ -38,3 +36,7 @@ You can see an example of this file structure [here](https://github.com/ticdat/t
 
 More sophisticated packages with nested sub-directories are also possible. The current implementation only allows one sub-tier of subdirectory. That is to say, you can have directories within the package directory, but those directories can contain only .py files. 
 
+## How to deploy
+
+Packages like `pandas` or `ticdat` itself are given additional code so that they can be installed via `pip` commands and distributed as .whl (aka "wheel") files. Rather than ask data scientists to go through these additional steps, the Enframe Ticdat upload only looks for a .zip file that has archived the package directory.
+So all you need to do is make a .zip file of your package directory. Sometimes people get tripped up by making an empty zip file, and then inserting the .py files into it. It's important that the .zip file you create have the actual file structure. For Windows, this can be easily achieved by right-clicking the .zip file and selecting the appropriate Zip utility. 
