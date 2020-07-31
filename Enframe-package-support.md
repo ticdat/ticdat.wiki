@@ -39,4 +39,5 @@ More sophisticated packages with nested sub-directories are also possible. The c
 ## How to deploy
 
 Packages like `pandas` or `ticdat` itself are given additional code so that they can be installed via `pip` commands and distributed as .whl (aka "wheel") files. Rather than ask data scientists to go through these additional steps, the Enframe Ticdat upload only looks for a .zip file that has archived the package directory.
+
 So all you need to do is make a .zip file of your package directory. Sometimes people get tripped up by making an empty zip file, and then inserting the .py files into it. It's important that the .zip file you create have the actual file structure. For Windows, this can be easily achieved by right-clicking the .zip file and selecting the appropriate Zip utility. 
