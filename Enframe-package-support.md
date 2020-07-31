@@ -36,7 +36,5 @@ Here I am assuming there is a directory called diet_simple_package that has the 
 
 You can see an example of this file structure [here](https://github.com/ticdat/ticdat/tree/develop/examples/expert_section/diet_simple_package).
 
-### Caveat
-
-The current Enframe package support extends only one-tier package directories. That is to say, you can create a package directory named diet_simple_package, and you can put files like `__init__.py`, `__main__.py`, `schemas.py`, `solve.py` etc. in that directory. But you cannot create a sub-directory within the diet_simple_package directory and then upload that package to Enframe as a .zip file. The functionality to support nested sub-directories will be added at some point in the future, but even one tier-package directories offer a significant improvement to the organization of large bodies of code when compared the limitation of a  single .py file.
+More sophisticated packages with nested sub-directories are also possible. The current implementation only allows one sub-tier of subdirectory. That is to say, you can have directories within the package directory, but those directories can contain only .py files. 
 
