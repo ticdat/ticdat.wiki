@@ -9,7 +9,7 @@ This one was the easiest. Gurobi will provide you with a .pkg file that runs fro
 * The first step is to navigate the IBM support until you can get the download for the latest version of CPLEX. This was a file called `IBM_DownloadDirector.jnlp`, which would execute to create a directory called `DownloadDirector` by default. 
 * Inside of `DownloadDirector` was a file named `cplex_studio1210.osx.zip`. This in turn unpacked to create `cplex_studio12100-osx.app`, which could be opened from the command line like a normal OSX app.
 * This app guided through an install process that included some specific python instructions. 
-* Once the install process was complete, you just needed to execute the `python setup.py install` install that was indicated by the install process. Specifically, with the `setup.py` file in `/Applications/CPLEX_Studio1210/python`.
+* Once the install process was complete, you just needed to execute the `python setup.py install` statement that was specified by the install app. Specifically, with the `setup.py` file in `/Applications/CPLEX_Studio1210/python`.
 
 This process was much improved from the CPLEX 12.5 experience I had a few years ago (look in the history of this wiki page to see the previous steps I had to go through) so someone clearly put some effort into making this more professional.
 
