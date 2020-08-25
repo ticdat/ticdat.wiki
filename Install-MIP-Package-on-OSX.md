@@ -6,19 +6,12 @@ This one was the easiest. Gurobi will provide you with a .pkg file that runs fro
 
 # setting up docplex to solve locally on OSX
 
-The first step is to download the ILOG CPLEX Optimization Studio 12.5.1 (or whatever is the latest). CPLEX will give you a login and password.
+* The first step is to navigate the IBM support until you can get the download for the latest version of CPLEX. This was a file called `IBM_DownloadDirector.jnlp`, which would execute to create a directory called `DownloadDirector` by default. 
+* Inside of `DownloadDirector` was a file named `cplex_studio1210.osx.zip`. This in turn unpacked to create `cplex_studio12100-osx.app`, which could be opened from the command line like a normal OSX app.
+* This app guided through an install process that included some specific python instructions. 
+* Once the install process was complete, you just needed to execute the `python setup.py install` install that was indicated by the install process. Specifically, with the `setup.py` file in `/Applications/CPLEX_Studio1210/python`.
 
-For OSX, you download a .bin file (like `cplex_studio1263.osx.bin`). To get this file installed you need to do a couple things.
-* Make sure you have a [Java Development Kit](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) installed.
-* Give the downloaded file write access (e.g. `chmod 777 cplex_studio1263.osx.bin`)
-
-Then you can install the studio by running the .bin file using `./<bin filename>`, then follow the onscreen prompts.
-
-After the studio is installed you just have to get the `cplex` and `docplex` libraries for python.
-* `docplex` is on pypi and easy to install, just run `pip install docplex`.
-* `cplex` is trickier, because it's hidden in the CPLEX Studio directory. The installer should have said where the application got installed (for me it was in `~/Applications/`), but then you need to navigate to the this directory: `/<installation directory>/IBM/ILOG/CPLEX_STUDIO1263/cplex/python/2.7/x86-64_osx` (might be slightly different for you). Once you're in this directory run `python setup.py install`
-
-It's just that easy!
+This process was much improved from the CPLEX 12.5 experience I had a few years ago (look in the history of this wiki page to see the previous steps I had to go through) so someone clearly put some effort into making this more professional.
 
 # setting up xpress to solve on OSX
 
