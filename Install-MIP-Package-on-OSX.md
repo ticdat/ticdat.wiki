@@ -28,4 +28,6 @@ This process was much improved from the CPLEX 12.5 experience I had a few years 
 
 # the pulp cplex combo on OSX
 
-I was using [this](https://coin-or.github.io/pulp/guides/how_to_configure_solvers.html) page as my guide. Bear in mind, on an OSX machine, the file is just called `cplex` not `cplex.exe`. I found it by executing `printenv` and then poking around the directory indicated by the `CPLEX_STUDIO_DIR1210` directory.
+I was using [this](https://coin-or.github.io/pulp/guides/how_to_configure_solvers.html) page as my guide. Bear in mind, on an OSX machine, the file is just called `cplex` not `cplex.exe`. I found it by executing `printenv` and then poking around the directory indicated by the `CPLEX_STUDIO_DIR1210` environment variable. I found it in the directory resulting from appending `cplex/bin/x86-64_osx/` to the `CPLEX_STUDIO_DIR1210`  directory. This same directory was then added to the `PATH` environment variable by editing the `.profile` file. In other words, fairly normal MacOSX sys admin stuff.
+
+I think 
