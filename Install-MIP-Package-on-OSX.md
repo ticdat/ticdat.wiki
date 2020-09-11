@@ -25,3 +25,7 @@ This process was much improved from the CPLEX 12.5 experience I had a few years 
    * I just redo this step every time I test `ticdat` against xpress, but obviously there is some way to automate this step.
  * Again try `import xpress`. If there is a licensing error, make sure to get the appropriate .xpr licensing file and place it in the directory you're running from. 
 
+
+# the pulp cplex combo on OSX
+
+I was using [this](https://coin-or.github.io/pulp/guides/how_to_configure_solvers.html) page as my guide. Bear in mind, on an OSX machine, the file is just called `cplex` not `cplex.exe`. I found it by executing `printenv` and then poking around the directory indicated by the `CPLEX_STUDIO_DIR1210` directory.
