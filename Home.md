@@ -3,8 +3,7 @@
 * [Status and installation](ticdat-status).
 * Naming convention [best practices](ticdat-naming-conventions)
 * Enframe usage [details](enframe-and-ticdat).
-* Contact ticdat [here](mailto:peter.cacioppi@opexanalytics.com)
-
+* Contact ticdat? Please just submit an [issue](https://github.com/ticdat/ticdat/issues).
 
  
  
