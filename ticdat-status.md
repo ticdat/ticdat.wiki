@@ -1,6 +1,6 @@
 # Status
 
-`ticdat` 0.2.19 is currently available on [PyPi](https://pypi.python.org/pypi/ticdat/).
+`ticdat` 0.2.20 is currently available on [PyPi](https://pypi.python.org/pypi/ticdat/).
 
 `ticdat` supports Python 3.* only. 
 
