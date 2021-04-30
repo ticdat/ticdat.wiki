@@ -19,4 +19,4 @@ Finally, the [iris](https://github.com/ticdat/ticdat/blob/master/examples/iris/i
 
 ### Beyond further - the Tidy, Tested, Safe bootcamp course
 
-To read more about this, start at [here](https://github.com/ticdat/tidy_tested_safe/wiki). The goal would be to teach you how to move from simple one file examples, like we demonstrated here, to a real production ready Github repo, like [this].(https://github.com/ticdat/tts_diet).
+To read more about this, start [here](https://github.com/ticdat/tidy_tested_safe/wiki). The goal would be to teach you how to move from simple one file examples, like we demonstrated here, to a real production ready Github repo, like [this].(https://github.com/ticdat/tts_diet).
