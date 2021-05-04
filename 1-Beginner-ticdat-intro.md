@@ -18,3 +18,7 @@ Here is a listing of just the **Beginner ticdat** pages.
 1. [Command Line Example](4-Beginner-ticdat-command-line-example)
 1. [Data Integrity Example](5-Beginner-ticdat-data-integrity-example)
 1. [Pandas and ticdat](6-Beginner-ticdat-pandas-and-ticdat)
+
+### Beyond further - the Tidy, Tested, Safe bootcamp course
+
+To read more about this, start [here](https://github.com/ticdat/tidy_tested_safe/wiki/What-is-Tidy,-Tested,-Safe%3F). The goal would be to teach you how to move from simple one file examples, like we discussed in the 6 wiki pages you just read, to a real production ready Github repo, like [this](https://github.com/ticdat/tts_diet).
