@@ -16,7 +16,3 @@ That said, in general choices are great. Specifically `pandas` is great. One of 
 [This](ticdat-is-not-pandas) page goes into more detail on this issue.  Also, the [amplpy](https://github.com/ticdat/ticdat/tree/master/examples/amplpy) examples are useful for seeing the same Gurobi based data sets rendered with `PanDatFactory`. You don't need to have `amplpy` installed to import the example files and play around with the data.  One thing to note is that since a `DataFrame` object is capable of loading redundant rows into memory, the duplicate row checks are performed as part of the `solve` function (using `PanDatFactory.find_duplicates`). With `TicDatFactory`, its impossible to load a duplicated row into a dictionary, and thus duplicate checking happens prior to data ingestion (with routines like `TicDatFactory.xls.find_duplicates`). 
 
 Finally, the [iris](https://github.com/ticdat/ticdat/blob/master/examples/iris/iris.py) example demonstrates `PanDatFactory` playing nicely with `sklearn`, and the [datetime_solver](https://github.com/ticdat/ticdat/blob/master/examples/datetime/simple_datetime_solver.py) examples shows `PanDatFactory` playing nicely with `pandas.Timestamp`.
-
-### Beyond further - the Tidy, Tested, Safe bootcamp course
-
-To read more about this, start [here](https://github.com/ticdat/tidy_tested_safe/wiki). The goal would be to teach you how to move from simple one file examples, like we discussed in the 6 wiki pages you just read, to a real production ready Github repo, like [this](https://github.com/ticdat/tts_diet).
