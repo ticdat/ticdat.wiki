@@ -1,6 +1,7 @@
 # Beginner ticdat
 
-I've been teaching people how to use `ticdat` since the summer of 2015. There are generally two responses.
+I've been teaching people how to write more industrial grade code with `ticdat` since 2015. There are generally two responses.
+
 > Hey this is easy!
 
 Or
