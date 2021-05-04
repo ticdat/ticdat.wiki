@@ -5,7 +5,7 @@ So let's assume that nobody is afraid of `if __name__ == "__main__"` anymore, an
 
 > These scripts looked like they would give poor error messages (or maybe no error messages at all) if they were pointed at poorly formatted input tables.
 
-You probably won't be surprised if I told you that the beginner ticdat example set doesn't address all possible data problems with the diet example. Problems like missing table names, missing field names, and fields out of sequence have been addressed. By what if the "Min Nutrition" is bigger than the "Max Nutrition"? How about if there is more than one "pizza" entry in the foods table? What if there is a row in nutrition quantities which has a "Category" entry that doesn't match up with the categories table?  These are all important data requirements that ought to be validated before the solve process runs.
+You probably won't be surprised if I told you that the beginner ticdat example set doesn't address all possible data problems with the diet example. Problems like missing table names, missing field names, and fields out of sequence have been addressed. By what if the "Min Nutrition" is bigger than the "Max Nutrition"? How about if there is a null entry for the cost of given food? What if there is a row in nutrition quantities which has a "Category" entry that doesn't match up with the categories table?  These are all important data requirements that ought to be validated before the solve process runs.
 
 ### This sounds like too much work
 
