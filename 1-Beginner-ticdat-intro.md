@@ -1,6 +1,6 @@
 # Beginner ticdat
 
-I've been teaching people how to write industrial grade code with `ticdat` since 2015. There are generally two responses.
+I've been teaching people how to improve their Python skills  with `ticdat` since 2015. There are generally two responses.
 
 > Hey this is easy!
 
