@@ -14,9 +14,9 @@ That said, `pandas` is an incredibly popular and powerful data library. If you w
 Bear in mind that you don't need to spend a lot of mental energy choosing between `TicDatFactory` and `PanDatFactory`. 
 `ticdat` also makes it very easy to convert the data tables between `DataFrame` and dict-of-dicts. Specifically, the `TicDatFactory.copy_to_pandas` and `PanDatFactory.copy_to_tic_dat` subroutines make it easy to switch between a dict-of-dicts and `DataFrame` representation of tabular data.
 
-### Further reading
-
-[This](ticdat-is-not-pandas) page goes into more detail on this issue.  
-
 One thing to note is that since a `DataFrame` object is capable of loading redundant rows into memory, the duplicate row checks are performed as part of the `solve` function (using `PanDatFactory.find_duplicates`). With `TicDatFactory`, it's impossible to load a duplicated row into a dictionary, and thus duplicate checking happens prior to data ingestion (with routines like `TicDatFactory.xls.find_duplicates`). 
+
+[This](ticdat-is-not-pandas) page goes into more detail on the relationship between `ticdat` and `pandas`.  
+
+
 
