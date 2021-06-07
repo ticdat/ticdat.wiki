@@ -5,7 +5,7 @@
 The examples that have been discussed so far all use `TicDat` data structures. As such, they represent a data table as a dictionary (technically, as a dict-of-dicts). I see two main advantages to this data format instead of a `pandas.DataFrame` representation.
  
 
-1. Pure Python data structures strike me as more natural for the task of rendering a system-of-equations. MIP building typically involves iterating over one table, and cross-referencing each row with a subset of matching rows from another table. However, high frequency searches for individual rows is not a "pandonic" use of `pandas`. A bona-fide [pandas guru](https://github.com/jreback) is right on the money when he says "iterating over values is not idiomatic at all and completely non performant". While the performance hit associated with frequent `DataFrame` value specific look ups might not be a performance bottleneck, it is easily avoided by using dictionaries and `ticdat.Slicer`.   
+1.  MIP building typically involves iterating over one table, and cross-referencing each row with a subset of matching rows from another table. However, high frequency searches for individual rows is not a "pandonic" use of `pandas`. While the performance hit associated with frequent `DataFrame` value specific row look ups might not be a performance bottleneck, it is easily avoided by using dictionaries and `ticdat.Slicer`.   
 1. `TicDat` objects (i.e. objects created by `TicDatFactory`) have enhancements that make table population easier than with either pure dictionary or a `pandas.DataFrame` representation of a table. Read more about this functionality [here](ticdat-defaultdict-enhancements). 
  
 
