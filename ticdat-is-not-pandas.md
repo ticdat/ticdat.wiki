@@ -13,4 +13,6 @@ While it goes without saying that `pandas` is an incredible tool, a `DataFrame` 
 
 ### Should I use TicDatFactory or PanDatFactory?
 
-If you're building an optimization engine with `gurobipy` (or PuLP, or something similar) then `TicDatFactory` will likely be the best fit, for the reasons outlined above. If you are using `amplpy`, then `PanDatFactory` is the right call. Similarly, `pandas.DataFrame` objects are generally useful for most machine learning tasks. Finally, bear in mind that your choice of `TicDatFactory` or `PanDatFactory` is somewhat arbitrary, as there are built in routines for converting from `TicDat` to `PanDat` format, and vice-versa.
+If you're building an optimization engine with `gurobipy` (or PuLP, or something similar) then `TicDatFactory` will likely be the best fit, for the reasons outlined above. On the other hand, `pandas.DataFrame` objects are generally useful for most machine learning tasks. Since `pandas` is so well known, you might simply find it easier to convince a team to standardize around `DataFrame` as the default representation of a table, and thus `PanDatFactory` will be a better fit. 
+
+Finally, bear in mind that your choice of `TicDatFactory` or `PanDatFactory` is somewhat arbitrary, as there are built in routines for converting from `TicDat` to `PanDat` format, and vice-versa.
