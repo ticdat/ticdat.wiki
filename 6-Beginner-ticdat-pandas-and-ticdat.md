@@ -2,7 +2,7 @@
 
 # pandas and ticdat
 
-The examples that have been discussed so far all use `TicDat` data structures. As such, they represent a data table as a dictionary (technically, as a dict-of-dicts). Some people find dict-of-dicts representation convenient for the idioms associated with Mixed Integer Programming. Moreover, when writing data into the solution tables, `ticdat` provides some `defaultdict`-esque [enhancements](ticdat-defaultdict-enhancements) that might make your code cleaner.
+The examples that have been discussed so far all use `TicDat` data structures. As such, they represent a data table as a dictionary (technically, as a dict-of-dicts). Some people find dict-of-dicts representation convenient for the idioms associated with Mixed Integer Programming. Moreover, when writing data into the solution tables, `TicDatFactory` provides some `defaultdict`-esque [enhancements](ticdat-defaultdict-enhancements) that might make your code cleaner.
  
 That said, `pandas` is an incredibly popular and powerful data library. If you want a `pandas.DataFrame` to be the default representation of a table, then you can just use `PanDatFactory` instead of `TicDatFactory`. Here are a few examples of engines that use `ticdat` this way.
    * For a MIP example, see `gurobipy/netflow/netflow_pd.py`. 
