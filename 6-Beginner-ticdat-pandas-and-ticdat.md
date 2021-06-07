@@ -2,23 +2,21 @@
 
 # pandas and ticdat
 
-The examples that have been discussed so far all use `TicDat` data structures. As such, they represent a data table as a dictionary (technically, as a dict-of-dicts). I see two main advantages to this data format instead of a `pandas.DataFrame` representation.
+The examples that have been discussed so far all use `TicDat` data structures. As such, they represent a data table as a dictionary (technically, as a dict-of-dicts). Some people find dict-of-dicts representation convenient for the idioms associated with Mixed Integer Programming. 
  
-
-1.  MIP building typically involves iterating over one table, and cross-referencing each row with a subset of matching rows from another table. However, high frequency searches for individual rows is not a "pandonic" use of `pandas`. While the performance hit associated with frequent `DataFrame` value specific row look ups might not be a performance bottleneck, it is easily avoided by using dictionaries and `ticdat.Slicer`.   
-1. `TicDat` objects (i.e. objects created by `TicDatFactory`) have enhancements that make table population easier than with either pure dictionary or a `pandas.DataFrame` representation of a table. Read more about this functionality [here](ticdat-defaultdict-enhancements). 
- 
-
-### Choices are great, and pandas is great.
-
-That said, in general choices are great. Specifically `pandas` is great. If you want your `solve` subroutine to accept a pre-validated collection of `DataFrame` objects, then just use `PanDatFactory` instead of `TicDatFactory`.  
-
- * Here are some examples.
- * Be aware that row-duplicates are handled somewhat differently.
- * Its not a tough choice, you can easily convert the data.
+That said, `pandas` is an incredibly popular and powerful data library. If you want a `pandas.DataFrame` to be the default representation of a table, then you can just use `PanDatFactory` instead of `TicDatFactory`. Here are a few examples of engines that use `ticdat` this way.
+   * For a MIP example, see `gurobipy/netflow/netflow_pd.py`. 
+   * The `iris/iris.py` example shows `PanDatFactory` connecting through to the widely used `sklearn` package 
+   for machine learning.
+   * The `datetime/simple_datetime_solver.py` engine demonstrates how `PanDatFactory` can validate and munge timestamp
+   data.
+   
+Bear in mind that you don't need to spend a lot of mental energy choosing between `TicDatFactory` and `PanDatFactory`. 
+`ticdat` also makes it very easy to convert the data tables between `DataFrame` and dict-of-dicts. Specifically, the `TicDatFactory.copy_to_pandas` and `PanDatFactory.copy_to_tic_dat` subroutines make it easy to switch between a dict-of-dicts and `DataFrame` representation of tabular data.
 
 ### Further reading
 
-[This](ticdat-is-not-pandas) page goes into more detail on this issue.  Also, the [amplpy](https://github.com/ticdat/ticdat/tree/master/examples/amplpy) examples are useful for seeing the same Gurobi based data sets rendered with `PanDatFactory`. You don't need to have `amplpy` installed to import the example files and play around with the data.  One thing to note is that since a `DataFrame` object is capable of loading redundant rows into memory, the duplicate row checks are performed as part of the `solve` function (using `PanDatFactory.find_duplicates`). With `TicDatFactory`, its impossible to load a duplicated row into a dictionary, and thus duplicate checking happens prior to data ingestion (with routines like `TicDatFactory.xls.find_duplicates`). 
+[This](ticdat-is-not-pandas) page goes into more detail on this issue.  
 
-Finally, the [iris](https://github.com/ticdat/ticdat/blob/master/examples/iris/iris.py) example demonstrates `PanDatFactory` playing nicely with `sklearn`, and the [datetime_solver](https://github.com/ticdat/ticdat/blob/master/examples/datetime/simple_datetime_solver.py) examples shows `PanDatFactory` working with `pandas.Timestamp`.
+One thing to note is that since a `DataFrame` object is capable of loading redundant rows into memory, the duplicate row checks are performed as part of the `solve` function (using `PanDatFactory.find_duplicates`). With `TicDatFactory`, it's impossible to load a duplicated row into a dictionary, and thus duplicate checking happens prior to data ingestion (with routines like `TicDatFactory.xls.find_duplicates`). 
+
