@@ -6,7 +6,7 @@ I suspect that people who are intimidated by `ticdat` are often scared off by th
 
 I also think that some people are put off by seeing `if __name__ == "__main__":` in an example file. I admit, it looked a little scary the first time I saw it, but this is normal Python. It's backed up by a mountain of [hive mind support](https://www.google.com/search?q=if+__name__+%3D%3D+%22__main__%22&rlz=1C5CHFA_enUS585US585&oq=if+__name__+%3D%3D+%22__main__%22&aqs=chrome..69i57j0l7.3143j0j7&sourceid=chrome&ie=UTF-8). I certainly have no regrets with aligning `ticdat` pedagogy with normal Python, since the advantage of doing so is exactly the massive number of useful hits the Google search yields. 
 
-At any rate, the diet.py file here works like this - when run from the command line, the `standard_main` function is called. This function parses the command line arguments, so that if you call
+At any rate, the diet.py file here works like this - when run from the command line, the `standard_main` function is called. This function parses the command line arguments, so that if you execute
 
 ```python diet.py -i diet.xls -o solution.xls```
 
