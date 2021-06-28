@@ -8,11 +8,11 @@ I also think that some people are put off by seeing `if __name__ == "__main__":`
 
 At any rate, the diet.py file here works like this - when run from the command line, the `standard_main` function is called. This function parses the command line arguments, so that if you call
 
-``` diet.py -i diet.xls -o solution.xls```
+```python diet.py -i diet.xls -o solution.xls```
 
 then it is the same result (with slightly better error messages) as launching `dietxls.py`.  Similarly, running
 
-``` diet.py -i diet.db -o solution.db ```
+```python diet.py -i diet.db -o solution.db ```
 
 is equivalent to launching `dietsql.py`. The `standard_main` functionality has evolved over the years to be a lot less readable (since it now supports "action functions" as well as `solve`) so I link [here](https://github.com/ticdat/ticdat/blob/v0.2.5/ticdat/utils.py#L23) to one of the earlier versions. As you can see, all it does is read the `-i` and `-o` arguments from the command line, and then make a guess as to the file type from the file extension. It also looks for duplicates before reading the files.
 
@@ -20,7 +20,7 @@ is equivalent to launching `dietsql.py`. The `standard_main` functionality has e
 
 Note that there is no need for a `dietdata.py`, but instead I included a [diet.json](https://github.com/ticdat/ticdat/blob/master/examples/beginner_ticdat/command_line_example/diet.json) file. So running 
 
-``` diet.py -i diet.json -o solution.xls ```
+```python  diet.py -i diet.json -o solution.xls ```
 
 will read from `diet.json` and write to the Excel file `solution.xls`. JSON files can be difficult to generate by hand, but the `ticdat` JSON file readers are smart enough to recognize the "list of lists" format shown here.`ticdat` can also read from the JSON format that `pandas` uses, which is a little harder to generate by hand.
 
