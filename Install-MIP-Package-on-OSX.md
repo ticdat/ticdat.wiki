@@ -2,7 +2,10 @@ This doesn't have anything particular to do with `ticdat`. This is just a conven
 
 # setting up gurobipy on OSX
 
-This one was the easiest. Gurobi will provide you with a .pkg file that runs from the command line. (If you're upgrading, please go to the python-packages directory and remove the old `gurobipy` directory). Then go to `/Library` and look for the appropriate Gurobi installed directory. A  `setup.py` file shouldn't be hard to find (my current one is in `/Library/gurobi701/mac64`). From here exectue `python setup.py install`. Then follow the Gurobi instructions on how to create a valid license file.
+Just `pip install gurobipy` and then get your license set up. (Or not, the non-licensed Gurobi allows 2K X 2K) files.
+
+Feel free to look in the history of this wiki page to see how things were before `gurobipy` was on PyPi. It was never hard, in my experience,. 
+
 
 # setting up docplex to solve locally on OSX
 
