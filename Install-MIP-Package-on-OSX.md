@@ -2,7 +2,7 @@ This doesn't have anything particular to do with `ticdat`. This is just a conven
 
 # setting up gurobipy on OSX
 
-Just `pip install gurobipy` and then get your license set up. (Or not, the non-licensed Gurobi allows 2K X 2K) files.
+Just `pip install gurobipy` and then get your license set up from the [Gurobi](https://www.gurobi.com/) web page. (Or skip licensing... the non-licensed Gurobi allows 2K X 2K) files.)
 
 Feel free to look in the history of this wiki page to see how things were before `gurobipy` was on PyPi. It was never hard, in my experience,. 
 
