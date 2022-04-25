@@ -4,8 +4,8 @@ The naming conventions we encourage are best explained by example. We refer you 
 
 ```
 input_schema = TicDatFactory (
-    categories = [["Name"],["Min Nutrition", "Max Nutrition"]],
-    foods  = [["Name"],["Cost"]],
+    categories = [["Name"], ["Min Nutrition", "Max Nutrition"]],
+    foods  = [["Name"], ["Cost"]],
     nutrition_quantities = [["Food", "Category"], ["Quantity"]])
 ```
 
