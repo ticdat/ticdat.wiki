@@ -23,8 +23,10 @@ To read more on this subject, please consult the notebooks [here](https://github
 
 Roundoff has actually integrated the dirty data checks into its web-browser GUI. Imagine a user who has a 10,000 record data set with just 4 dirty data records. A `ticdat` app deployed on Roundoff will solve this "needle in the haystack" problem quite easily.  The user need only load the data onto Roundoff and run "Solve" (or "Validate"). to populate the data integrity sub-schema below.
 
-![enframe_slick](https://user-images.githubusercontent.com/5625059/80319560-c6b0bd00-87c5-11ea-8ad9-8bd85d0ed4f9.png)
+![roundoff_slick_1](https://user-images.githubusercontent.com/5625059/165179215-fc943e92-eb00-4d0f-8c73-3d3f458cc46f.png)
 
-As an aside, the Enframe ticdat app generator completely ignores any command line functionality, so if the [previous section](https://github.com/ticdat/ticdat/wiki/4-Beginner-ticdat-command-line-example) irritated you, you can happily use the satellite file technique and just upload the "pure" engine file.  
+![roundoff_slick_2](https://user-images.githubusercontent.com/5625059/165179245-62f1fb62-2bc9-4d3d-947e-4fc89b4243c8.png)
+
+As an aside, the Roundoff ticdat app generator completely ignores any command line functionality, so if the [previous section](https://github.com/ticdat/ticdat/wiki/4-Beginner-ticdat-command-line-example) irritated you, you can happily use the satellite file technique and just upload the "pure" engine file.  
 
 [Pandas and ticdat](6-Beginner-ticdat-pandas-and-ticdat)
