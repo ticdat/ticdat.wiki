@@ -1,4 +1,4 @@
-If you have `roundoffconnect` installed, then you can take advantage of Roundoff command line functionality with `ticdat`. 
+If you have `roundoffconnect` installed, then you can take advantage of `ticdat`'s command line functionality to run models on Roundoff. 
 
 ### upload and solve
 
