@@ -23,7 +23,7 @@ The server entry refers to the Roundoff server to which you have access. The app
 * Create a new scenario for the app referred to by app_id.
 * Upload the data from input.xlsx into this scenario.
 * Launch a solve operation on this scenario and wait for this solve to finish.
-* If a solution was found, download it into the solution.xlsx Excel file.
+* If a solution was found, download it into the output.xlsx Excel file.
 
 
 ### upload only
