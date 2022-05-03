@@ -72,3 +72,6 @@ Here is what the roundoff_config.json file would look like.
 
 In this case the scenario entry can either be a string (in which case it should be the name of a scenario on the server) or it can be an integer (in which case it should be the ID of a scenario on the server). Either way, it should refer to a scenario which already has a solution. That is to say, you should run this step after the solve has already completed. This solution will be downloaded from the server and downloaded to the output.xlsx Excel file.
 
+### Do something else
+
+If you want to do something that isn't covered by one of the examples above, then just write your own Python glue script. The `roundoffconnect` documentation and example notebooks can help get you stated. 
