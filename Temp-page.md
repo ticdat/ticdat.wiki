@@ -15,5 +15,6 @@
 * `TicDatFactory` and `PanDatFactory` now consistent in terms of always json-dumping an empty list for an empty table.
 * `get_row_predicates` added to `TicDatFactory`, `PanDatFactory` to allow easier programmatic assessment of current row predicates.
 * `remove_parameter` added to `TicDatFactory`, `PanDatFactory`.
+* `TicDatFactory` now allows default values for primary key fields.
 
 
