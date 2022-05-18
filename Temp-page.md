@@ -1,3 +1,8 @@
+* `clone_` functions added to `TicDatFactory` and `PanDatFactory` to support the following schema manipulations via cloning.
+  * Adding a table. (Removing a table has been available for a while with the `table_restrictions` argument of the vanilla `clone`.
+  * Adding a column.
+  * Removing a column.
+  * Renaming a column. 
 * `duplicates_ticdat_init` flag available to better manage the duplicate rows when initializing `TicDat` objects. (#151)
 * munging speed improvement for infinity io flag (#131)
 * `-r` command line support for Roundoff. #159
