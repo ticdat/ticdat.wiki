@@ -6,7 +6,9 @@
 * `duplicates_ticdat_init` flag available to better manage the duplicate rows when initializing `TicDat` objects. (#151)
 * munging speed improvement for infinity io flag (#131)
 * `-r` command line support for Roundoff. #159
-* Enframe support removed. (This was old `-e` command line argument).
+* Enframe support removed. 
+  * `-e` command line argument now used for something else.
+  * `dat_restricted` `sln_restricted` removed from `ticdat`. (These are super-easy to re-create manually is anyone needs them for backwards compatibility).
 * Fixed empty-string bug when checking a `datetime` data type. (#162)
 * `tooltips` added to `TicDatFactory`, `PanDatFactory` for better schema documentation. (#156)
 * `-e` command line argument now supports creation of data integrity errors report. (#164).
