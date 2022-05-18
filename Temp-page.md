@@ -5,5 +5,6 @@
 * Fixed empty-string bug when checking a `datetime` data type. (#162)
 * `tooltips` added to `TicDatFactory`, `PanDatFactory` for better schema documentation. (#156)
 * `-e` command line argument now supports creation of data integrity errors report. (#164).
+* `TicDatFactory` and `PanDatFactory` now consistent in terms of always json-dumping an empty list for an empty table.
 
 
