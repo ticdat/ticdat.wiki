@@ -12,5 +12,6 @@
 * `-e` command line argument now supports creation of data integrity errors report. (#164).
 * `TicDatFactory` and `PanDatFactory` now consistent in terms of always json-dumping an empty list for an empty table.
 * `get_row_predicates` added to `TicDatFactory`, `PanDatFactory` to allow easier programmatic assessment of current row predicates.
+* `remove_parameter` added to `TicDatFactory`, `PanDatFactory`.
 
 
