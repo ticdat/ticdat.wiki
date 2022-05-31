@@ -7,8 +7,8 @@ def make_kwargs_for_min_max_check(dat):
     full_parameters = input_schema.create_full_parameters_dict(dat)
     return {"min_adjuster": full_parameters["Minimum Nutrition Adjustment Factor"]}
 def min_max_predicate(row, min_adjuster):
-    # this function is different from the default predicate - it returns True for success and the error message
-    # for failure
+    # this function is different from the default predicate 
+    # it returns True for success and the error message for failure
     if row["Max Nutrition"] >= row["Min Nutrition"] * min_adjuster:
         return True
     return f"Min Nutrtion of {row['Min Nutrition'] * min_adjuster} is bigger than {row['Max Nutrition']}"
