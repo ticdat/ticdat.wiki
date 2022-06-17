@@ -41,9 +41,9 @@ pip install git+https://github.com/ticdat/ticdat.git@97162289a9ca2d9fb251249eaa6
 
 The following packages are optionally recognized.
  * `pandas` needs to be installed to use `PanDatFactory`. This is the only additional package you need to install if you wish to build models with `PanDatFactory` (other than the optimization engine packages such as `amplpy` or `gurobipy`).
- * `xlrd`, `xlwt`, `xlsxwriter` 
-   * You will need to install these packages yourself to empower the `TicDatFactory.xls` attribute functionality.
-   * These packages should be installed for you if you install Python via [Anaconda](https://www.continuum.io/downloads).
+ * `xlsxwriter`, `openpyxl`, `xlrd`, `xlwt`, 
+   * You will need to install these packages yourself to fully empower the `TicDatFactory.xls` attribute functionality.  
+   * `xlsxwriter`, `openpyxl` and  `xlrd` should be installed for you if you install Python via [Anaconda](https://www.continuum.io/downloads). ``xlwt` is only used to write ".xls" files, so you probably don't need it.
 
 * `pyodbc`, `pypyodbc`
   * You will need to install either `pyodbc` or `pypyodbc` package to empower the `TicDatFactory.mdb` attribute functionality.
