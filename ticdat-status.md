@@ -21,7 +21,7 @@ Sometimes it makes sense to share a share a newer version of ticdat than what is
 So to install a specific tagged version of ticdat (which might be an older version of ticdat, or might be a newer version than what is on pypi) use a `git+https` command. For example, to install the most current internal version....
 
 ```
-pip install git+https://github.com/ticdat/ticdat.git@0.2.21.2
+pip install git+https://github.com/ticdat/ticdat.git@0.2.22.2
 ```
 
 Or for an older internal version.
