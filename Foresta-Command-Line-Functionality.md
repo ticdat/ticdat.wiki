@@ -18,7 +18,7 @@ Where input.xlsx is a diet compatible Excel file and foresta_config.json is a pr
 }
 ``` 
 
-The server entry refers to the Foresta server to which you have access. The app_id entry refers to the ID for an application you created by uploading diet.py to the server. The token entry is a Foresta personal access token which you created on the server. There is no mode entry specified in this example, so the mode defaults to "upload and solve". The `standard_main` function of `ticdat` will process this foresta_config.json file and perform the following steps.
+The server entry refers to the Foresta server to which you have access. The app_id entry refers to the "In Project ID" (as opposed to the Global ID) for the app  created by uploading diet.py to the server and then attaching it to a Project. The token entry is a Foresta personal access token which you created on the server. There is no mode entry specified in this example, so the mode defaults to "upload and solve". The `standard_main` function of `ticdat` will process this foresta_config.json file and perform the following steps.
 
 * Create a new scenario for the app referred to by app_id.
 * Upload the data from input.xlsx into this scenario.
