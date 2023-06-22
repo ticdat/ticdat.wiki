@@ -19,14 +19,14 @@ Luckily, once you have defined your `input_schema`, then `ticdat` makes it relat
 
 To read more on this subject, please consult the notebooks [here](https://github.com/ticdat/ticdat/blob/master/examples/gurobipy/diet/ticdat_and_dirty_data.ipynb) and [here](https://github.com/ticdat/ticdat/blob/master/examples/expert_section/amplpy/diet/ticdat_and_dirty_data.ipynb).
 
-### Roundoff makes this slick
+### Foresta makes this slick
 
-Roundoff has actually integrated the dirty data checks into its web-browser GUI. Imagine a user who has a 10,000 record data set with just 4 dirty data records. A `ticdat` app deployed on Roundoff will solve this "needle in the haystack" problem quite easily.  The user need only load the data onto Roundoff and run "Solve" (or "Validate"). to populate the data integrity sub-schema below.
+Foresta has actually integrated the dirty data checks into its web-browser GUI. Imagine a user who has a 10,000 record data set with just 4 dirty data records. A `ticdat` app deployed on Foresta will solve this "needle in the haystack" problem quite easily.  The user need only load the data onto Foresta and run "Solve" (or "Validate"). to populate the data integrity sub-schema below.
 
 ![roundoff_slick_1](https://user-images.githubusercontent.com/5625059/165179215-fc943e92-eb00-4d0f-8c73-3d3f458cc46f.png)
 
 ![roundoff_slick_2](https://user-images.githubusercontent.com/5625059/165179245-62f1fb62-2bc9-4d3d-947e-4fc89b4243c8.png)
 
-As an aside, the Roundoff ticdat app generator completely ignores any command line functionality, so if the [previous section](https://github.com/ticdat/ticdat/wiki/4-Beginner-ticdat-command-line-example) irritated you, you can happily use the satellite file technique and just upload the "pure" engine file.  
+As an aside, the Foresta ticdat app generator completely ignores any command line functionality, so if the [previous section](https://github.com/ticdat/ticdat/wiki/4-Beginner-ticdat-command-line-example) irritated you, you can happily use the satellite file technique and just upload the "pure" engine file.  
 
 [Pandas and ticdat](6-Beginner-ticdat-pandas-and-ticdat)
