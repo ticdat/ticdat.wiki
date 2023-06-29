@@ -19,6 +19,6 @@ To summarize, when defining your `TicDatFactory`/`PanDatFactory` objects please 
 * Use all lower case for table names, and replace white space with underscore. ticdat will do extra work to insure that users can be presented with more professional looking names.
 * Use upper/lower case and white space appropriately when defining field names. ticdat will generally look for these exact names when interacting with outside data sources.
 
-Finally, note that when deploying on Roundoff there are overrides that a developer can define to control the table display names with more precision, although such fine grain control should be used carefully.
+Finally, note that when deploying on Foresta there are overrides that a developer can define to control the table display names with more precision, although such fine grain control should be used carefully.
 
 
