@@ -22,6 +22,6 @@ Here is a listing of just the **Beginner ticdat** pages.
 
 ### Industrial programming - the Tidy, Tested, Safe bootcamp course
 
-I  created a self-guided course that uses `ticdat` to teach industrial programming techniques. The goal is teach you how to move from simple one file examples, like we discussed in the 6 wiki pages you just read, to a real production ready Github repo, like [this](https://github.com/ticdat/tts_diet).
+I  created a self-guided course that uses `ticdat` to teach industrial programming techniques. The goal is teach you how to move from simple one file examples, discussed in the 5 wiki pages referenced above, to a real production ready Github repo, like [this](https://github.com/ticdat/tts_diet).
 
 To read more about this, start [here](https://github.com/ticdat/tidy_tested_safe/wiki).
