@@ -12,7 +12,7 @@ Where input.xlsx is a diet compatible Excel file and foresta_config.json is a pr
 
 ```
 {
-  "server": "https://roundoff-beta.marketseer.com",
+  "server": "https://foresta-dev.decisionspot.com",
   "app_id": 199,
   "token": "rfp_467df3dc-XXXX-c507-9507-3a74271524c1"
 }
@@ -40,7 +40,7 @@ Here is what the foresta_config.json file would look like.
 
 ```
 {
-  "server": "https://roundoff-beta.marketseer.com",
+  "server": "https://foresta-dev.decisionspot.com",
   "app_id": 199,
   "token": "rfp_467df3dc-XXXX-c507-9507-3a74271524c1", 
   "mode": "upload only"
@@ -62,7 +62,7 @@ Here is what the foresta_config.json file would look like.
  
 ```
 {
-  "server": "https://roundoff-beta.marketseer.com",
+  "server": "https://foresta-dev.decisionspot.com",
   "app_id": 199,
   "token": "rfp_467df3dc-XXXX-c507-9507-3a74271524c1", 
   "mode": "download from scenario", 
