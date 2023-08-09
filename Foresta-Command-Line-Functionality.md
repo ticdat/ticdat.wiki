@@ -5,7 +5,7 @@ If you have `dspotconnect` installed, then you can take advantage of `ticdat`'s 
 If you run the following from your command line
 
 ```
-python diet.py -i input.xlsx -o output.xlsx -r foresta_config.json
+python diet.py -i input.xlsx -o output.xlsx -f foresta_config.json
 ```
 
 Where input.xlsx is a diet compatible Excel file and foresta_config.json is a properly formatted configuration file, then `ticdat` will run the diet model on a Foresta server. Here is an example of how foresta_config.json might look.
@@ -32,7 +32,7 @@ The following is an example of loading the data into a Foresta scenario but not 
 
 
 ```
-python diet.py -i input.xlsx -r foresta_config.json
+python diet.py -i input.xlsx -f foresta_config.json
 ```
 
 Here is what the foresta_config.json file would look like.
@@ -55,7 +55,7 @@ Here is what the foresta_config.json file would look like.
 Since a solve might take a long time, you might want to recover a solution from a solve that was launched previously. The command line in this case would look like this.
 
 ```
-python diet.py -o output.xlsx -r foresta_config.json
+python diet.py -o output.xlsx -f foresta_config.json
 ```
 
 Here is what the foresta_config.json file would look like.
