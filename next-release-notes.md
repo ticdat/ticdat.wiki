@@ -13,7 +13,11 @@ Will fix these in this release
 - TypeError: '<' not supported between instances of 'str' and 'int' #173
 
 
-# documentation reminder from Sam
+# documentation notes from Sam
+
+Here is the old email from Sam, June 19 2022.
+
+----
 
 > I think you edit the pydocmd.yml file in the repo.
 
@@ -33,4 +37,7 @@ Will fix these in this release
 
 > Thats all I remember, but this is the documentation tool we use, so their site probably has more useful info https://github.com/NiklasRosenstein/pydoc-markdown
 
+---
+
+Problem here is that running `pip install pydoc-markdown` doesn't install a `pydocmd` file in `anaconda3/bin`, it installs a `pydoc-markdown` file. And the links Sam references has a documentation link [here](https://niklasrosenstein.github.io/pydoc-markdown/api/cli/) which seems inconsistent with his 2022 email instructions.
 
