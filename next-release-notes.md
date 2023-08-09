@@ -20,10 +20,15 @@ I think you edit the pydocmd.yml file in the repo.
 Then run the following commands to update the wiki site
 
 Make sure you have pydocmd installed ("pip install pydoc-markdown")
+
 Checkout the branch you want to use the documentation on
+
 CD to the "docs" folder.
+
 run "pydocmd build"
+
 run "pydocmd gh-deploy"
+
 When it's done running the "gh-pages" branch of ticdat should have been updated.
 
 Thats all I remember, but this is the documentation tool we use, so their site probably has more useful info https://github.com/NiklasRosenstein/pydoc-markdown
