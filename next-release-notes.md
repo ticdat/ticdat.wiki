@@ -10,7 +10,9 @@ Will fix these in this release
 
 - clone_add_a_column has a bad argument check #184
 - faster_df_apply cleaned up a bit for newer pandas #182
+- replace roundoffconnect with dspotconnect and use the -f argument #181
 - TypeError: '<' not supported between instances of 'str' and 'int' #173
+
 
 
 # documentation notes from Sam
