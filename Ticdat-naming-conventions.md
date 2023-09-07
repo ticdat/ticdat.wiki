@@ -1,4 +1,4 @@
-As with everything in the world of Python, there are some best practices for ticdat that aren't strictly enforced, but are strongly encouraged. Specifically, there are naming conventions for creating your `TicDatFactory`/`PanDatFactory` objects that will tend to make your code easier to work with. In particular, we strongly encourage you to follow these conventions when deploying on an app deployment platform like Roundoff.
+As with everything in the world of Python, there are some best practices for ticdat that aren't strictly enforced, but are strongly encouraged. Specifically, there are naming conventions for creating your `TicDatFactory`/`PanDatFactory` objects that will tend to make your code easier to work with. In particular, we strongly encourage you to follow these conventions when deploying on an app deployment platform like Foresta.
 
 The naming conventions we encourage are best explained by example. We refer you here to the diet.py code.
 
