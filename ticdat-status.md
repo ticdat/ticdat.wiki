@@ -18,16 +18,10 @@ pip install ticdat
 
 Sometimes it makes sense to share a share a newer version of ticdat than what is available on pypi. Because ticdat is pure Python it is easy to install it directly from Github itself. 
 
-So to install a specific tagged version of ticdat (which might be an older version of ticdat, or might be a newer version than what is on pypi) use a `git+https` command. For example, to install the most current internal version....
+So to install a specific tagged version of ticdat (which might be an older version of ticdat, or might be a newer version than what is on pypi) use a `git+https` command. For example, to install an older internal version
 
 ```
 pip install git+https://github.com/ticdat/ticdat.git@0.2.22.2
-```
-
-Or for an older internal version.
-
-```
-pip install git+https://github.com/ticdat/ticdat.git@0.2.19.6
 ```
 
 Or if you're more brave and know the commit SHA you want
