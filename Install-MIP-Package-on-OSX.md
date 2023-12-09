@@ -38,4 +38,6 @@ I was using [this](https://coin-or.github.io/pulp/guides/how_to_configure_solver
 This section isn't even about installations. Its just some notes on MIP APIs that I think are helpful. 
 
 [SOS constraint](https://www.gurobi.com/documentation/current/refman/py_sos.html#:~:text=A%20type%201%20SOS%20constraint,contiguous%20in%20the%20ordered%20set.)
+
+[Indicator constraint](https://www.ibm.com/support/pages/difference-between-using-indicator-constraints-and-big-m-formulation) (Gurobi and FICO both have these as well, I thought this was a nice page explaining "Big M vs indicator" from CPLEX. 
  
