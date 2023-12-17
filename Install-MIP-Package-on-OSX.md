@@ -13,8 +13,6 @@ Feel free to look in the history of this wiki page to see how things were before
 
 If true, **this would be sad**, as it would mean there are only two MIP engines (Gurobi and Xpress) remaining current with modern developer needs. CPLEX was once a proud and might force in the world of MIP ... there is something sad about their inability to stay abreast of modern technology like Apple Silicon.  If I'm wrong, please let me know. 
 
------ 
-
 :(
 
 Here are my older instructions for installing CPLEX which worked on an Apple intel chip in 2020.
