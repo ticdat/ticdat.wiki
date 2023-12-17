@@ -9,6 +9,14 @@ Feel free to look in the history of this wiki page to see how things were before
 
 # setting up docplex to solve locally on OSX
 
+**NOTE** It appears that CPLEX hasn't maintained their offering with the latest Apple chips. See "We support only intel chip on Mac, not the M1 arm64 chip." from [here](https://github.com/google/or-tools/issues/3499). Also, the file options provided [here](https://pypi.org/project/cplex/#files), which looks like they have `cplex` whl files for Intel but not M1/2 chips. 
+
+If true, **this would be sad**, as it would mean there are only two MIP engines (Gurobi and Xpress) remaining current with modern developer needs. CPLEX was once a proud and might force in the world of MIP ... there is something sad about their inability to stay abreast of modern technology like Apple Silicon.  If I'm wrong, please let me know. :(
+
+Here are my older instructions for installing CPLEX which worked on an Apple intel chip in 2020.
+
+------
+
 * The first step is to navigate the IBM support until you can get the download for the latest version of CPLEX. This was a file called `IBM_DownloadDirector.jnlp`, which would execute to create a directory called `DownloadDirector` by default. 
 * Inside of `DownloadDirector` was a file named `cplex_studio1210.osx.zip`. This in turn unpacked to create `cplex_studio12100-osx.app`, which could be opened from the command line like a normal OSX app.
 * This app guided through an install process that included some specific python instructions. 
