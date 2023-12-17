@@ -18,15 +18,9 @@ This process was much improved from the CPLEX 12.5 experience I had a few years 
 
 # setting up xpress to solve on OSX
 
- * Don't forget you need to be in Python 3.X
- * You will be provided with a <foo>.tar file that needed to be unpacked.
-   * Here `foo`=xp8.0.4_macos_x86_64_setup.tar
- * This created a `foo` directory. In that directory there was a install.sh. Run it with `sudo sh install.sh` and it does intallish stuff and creates and populates `/opt/xpressmp/`.
- * `/opt/xpressmp/` needs to be part of the python path. I edited my custom .pth file appropriate to python 3.X to include `/opt/xpressmp/`, but you might use system variables instead.
- * Now open ipython and execute `import xpress`. This probably gives the "ImportError: dlopen...Library not loaded: libxprs.dylib ... Reason: image not found" error.
- * Fix this with `export DYLD_LIBRARY_PATH=/opt/xpressmp/lib/` from command shell. 
-   * I just redo this step every time I test `ticdat` against xpress, but obviously there is some way to automate this step.
- * Again try `import xpress`. If there is a licensing error, make sure to get the appropriate .xpr licensing file and place it in the directory you're running from. 
+This used to be much harder (see history). Its great that FICO has made this so easy. 
+
+I can't recall the exact steps I used, but it was straightforward based on a web page like [https://www.fico.com/fico-xpress-optimization/docs/latest/installguide/dhtml/chapinst1.html?scroll=seccommlic](this). I had a "xpauth.xpr" file. I set the XPAUTH_PATH environment variable to be the full path to this file. (A .profile or .zshrc file with an `export XPAUTH_PATH="/here/it/is/xpauth.xpr" line is the natural way to do this).
 
 
 # the pulp cplex combo on OSX
