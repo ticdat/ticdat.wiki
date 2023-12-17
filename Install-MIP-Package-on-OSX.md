@@ -9,7 +9,7 @@ Feel free to look in the history of this wiki page to see how things were before
 
 # setting up docplex to solve locally on OSX
 
-**NOTE** It appears that CPLEX hasn't maintained their offering with the latest Apple chips. See "We support only intel chip on Mac, not the M1 arm64 chip." from [here](https://github.com/google/or-tools/issues/3499). Also, the file options provided [here](https://pypi.org/project/cplex/#files), which looks like they have `cplex` whl files for Intel but not M1/2 chips. 
+**NOTE** It appears that CPLEX hasn't maintained their offering with the latest Apple chips. See "We support only intel chip on Mac, not the M1 arm64 chip." from [here](https://github.com/google/or-tools/issues/3499). Also, the file options provided [here](https://pypi.org/project/cplex/#files), which looks like they have `cplex` whl files for Intel but not M1/2 chips.  Also worthwhile info [here](https://discuss.python.org/t/apple-silicon-and-packaging/4516)
 
 If true, **this would be sad**, as it would mean there are only two MIP engines (Gurobi and Xpress) remaining current with modern developer needs. CPLEX was once a proud and might force in the world of MIP ... there is something sad about their inability to stay abreast of modern technology like Apple Silicon.  If I'm wrong, please let me know. 
 
