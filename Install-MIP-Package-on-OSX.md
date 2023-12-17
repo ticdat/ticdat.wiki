@@ -18,9 +18,9 @@ This process was much improved from the CPLEX 12.5 experience I had a few years 
 
 # setting up xpress to solve on OSX
 
-This used to be much harder (see history). Its great that FICO has made this so easy. 
+This used to be much harder (see history). Its great that FICO has improved this to make things easy. 
 
-I can't recall the exact steps I used, but it was straightforward based on a web page like [https://www.fico.com/fico-xpress-optimization/docs/latest/installguide/dhtml/chapinst1.html?scroll=seccommlic](this). I had a "xpauth.xpr" file. I set the XPAUTH_PATH environment variable to be the full path to this file. (A .profile or .zshrc file with an `export XPAUTH_PATH="/here/it/is/xpauth.xpr" line is the natural way to do this).
+I can't recall the exact steps I used, but it was straightforward based on a web page like [this](https://www.fico.com/fico-xpress-optimization/docs/latest/installguide/dhtml/chapinst1.html?scroll=seccommlic]). I had a "xpauth.xpr" file. I set the XPAUTH_PATH environment variable to be the full path to this file. (A .profile or .zshrc file with an `export XPAUTH_PATH="/here/it/is/xpauth.xpr" line is the natural way to do this).
 
 
 # the pulp cplex combo on OSX
