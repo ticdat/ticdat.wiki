@@ -15,16 +15,6 @@ If true, **this would be sad**, as it would mean there are only two MIP engines 
 
 :(
 
-Here are my older instructions for installing CPLEX which worked on an Apple intel chip in 2020.
-
-------
-
-* The first step is to navigate the IBM support until you can get the download for the latest version of CPLEX. This was a file called `IBM_DownloadDirector.jnlp`, which would execute to create a directory called `DownloadDirector` by default. 
-* Inside of `DownloadDirector` was a file named `cplex_studio1210.osx.zip`. This in turn unpacked to create `cplex_studio12100-osx.app`, which could be opened from the command line like a normal OSX app.
-* This app guided through an install process that included some specific python instructions. 
-* Once the install process was complete, you just needed to execute the `python setup.py install` statement that was specified by the install app. Specifically, with the `setup.py` file in `/Applications/CPLEX_Studio1210/python`.
-
-This process was much improved from the CPLEX 12.5 experience I had a few years ago (look in the history of this wiki page to see the previous steps I had to go through) so someone clearly put some effort into making this more professional.
 
 # setting up xpress to solve on OSX
 
@@ -49,3 +39,14 @@ This section isn't even about installations. Its just some notes on MIP APIs tha
 
 [Indicator constraint](https://www.ibm.com/support/pages/difference-between-using-indicator-constraints-and-big-m-formulation) (Gurobi and FICO both have these as well, I thought this was a nice page explaining "Big M vs indicator" from CPLEX. 
  
+
+# Some old notes
+
+Here are my older instructions for installing CPLEX which worked on an Apple intel chip in 2020.
+
+------
+
+* The first step is to navigate the IBM support until you can get the download for the latest version of CPLEX. This was a file called `IBM_DownloadDirector.jnlp`, which would execute to create a directory called `DownloadDirector` by default. 
+* Inside of `DownloadDirector` was a file named `cplex_studio1210.osx.zip`. This in turn unpacked to create `cplex_studio12100-osx.app`, which could be opened from the command line like a normal OSX app.
+* This app guided through an install process that included some specific python instructions. 
+* Once the install process was complete, you just needed to execute the `python setup.py install` statement that was specified by the install app. Specifically, with the `setup.py` file in `/Applications/CPLEX_Studio1210/python`.
