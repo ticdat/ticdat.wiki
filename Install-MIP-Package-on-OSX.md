@@ -42,7 +42,7 @@ This section isn't even about installations. Its just some notes on MIP APIs tha
 
 # Some old notes
 
-Here are my older instructions for installing CPLEX which worked on an Apple intel chip in 2020.
+Here are my older instructions for installing CPLEX which worked on my intel powered mac in 2020.
 
 ------
 
