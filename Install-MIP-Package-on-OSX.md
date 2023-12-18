@@ -13,7 +13,7 @@ Step 1 here is `pip install docplex`.
 
 Step 2, if you have an Intel chip (i.e. an old Mac) then you can just `pip install cplex`.  Then you have the community license.
 
-For a modern Mac with Apple Silicon (i.e. M1 or M2 chips) then you won't be able to `pip install cplex` directly. AFAK, this is because IBM doesn't offer a .whl file that works with Apple Silicon environment. See "We support only intel chip on Mac, not the M1 arm64 chip." from [here](https://github.com/google/or-tools/issues/3499). Also, the file options provided [here](https://pypi.org/project/cplex/#files), which looks like they have `cplex` whl files for Intel but not M1/2 chips.  Also worthwhile info [here](https://discuss.python.org/t/apple-silicon-and-packaging/4516)
+For a modern Mac with Apple Silicon (i.e. M1 or M2 chips) then you won't be able to `pip install cplex` directly. AFAIK, this is because IBM doesn't offer a .whl file that works with Apple Silicon architecture. See "We support only intel chip on Mac, not the M1 arm64 chip." from [here](https://github.com/google/or-tools/issues/3499). Also, the file options provided [here](https://pypi.org/project/cplex/#files), which looks like they have `cplex` whl files for Intel but not M1/2 chips.  Also worthwhile info [here](https://discuss.python.org/t/apple-silicon-and-packaging/4516)
 
 That said, there is a solution here based on rosetta. This was all passed on to me but [Sean Kelly](https://github.com/spkelle2).
 
