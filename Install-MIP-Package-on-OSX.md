@@ -22,7 +22,7 @@ CONDA_SUBDIR=osx-64 conda create -n cplex -c ibmdecisionoptimization cplex docpl
 conda activate cplex
 ```
 
-I still had trouble with this, as `pip` wasn't working for me in the `cplex` environment created by the above commands, but it did at least let me get basic tests to pass. I'm personally think its awkward that IBM forces you to use rosetta this way ... perhaps if enough people complain then they will release an Apple Silicon whl file for us. 
+I still had trouble with this, as `pip` wasn't working for me in the `cplex` environment created by the above commands, but it did at least let me get basic tests to pass. I personally think its awkward that IBM forces you to use rosetta this way ... perhaps if enough people complain then they will release an Apple Silicon .whl file for us. 
 
 # setting up xpress to solve on OSX
 
