@@ -9,12 +9,20 @@ Feel free to look in the history of this wiki page to see how things were before
 
 # setting up docplex to solve locally on OSX
 
-**NOTE** It appears that CPLEX hasn't maintained their offering with the latest Apple chips. See "We support only intel chip on Mac, not the M1 arm64 chip." from [here](https://github.com/google/or-tools/issues/3499). Also, the file options provided [here](https://pypi.org/project/cplex/#files), which looks like they have `cplex` whl files for Intel but not M1/2 chips.  Also worthwhile info [here](https://discuss.python.org/t/apple-silicon-and-packaging/4516)
+Step 1 here is `pip install docplex`.
 
-If true, **this would be sad**, as it would mean there are only two MIP engines (Gurobi and Xpress) remaining current with modern developer needs. CPLEX was once a proud and mighty force in the world of MIP ... there is something sad about their inability to stay abreast of modern technology like Apple Silicon.  If I'm wrong, please let me know. 
+Step 2, if you have an Intel chip (i.e. an old Mac) then you can just `pip install cplex`.  Then you have the community license.
 
-:(
+For a modern Mac with Apple Silicon (i.e. M1 or M2 chips) then you won't be able to `pip install cplex` directly. AFAK, this is because IBM doesn't offer a .whl file that works with Apple Silicon environment. See "We support only intel chip on Mac, not the M1 arm64 chip." from [here](https://github.com/google/or-tools/issues/3499). Also, the file options provided [here](https://pypi.org/project/cplex/#files), which looks like they have `cplex` whl files for Intel but not M1/2 chips.  Also worthwhile info [here](https://discuss.python.org/t/apple-silicon-and-packaging/4516)
 
+That said, there is a solution here based on rosetta. This was all passed on to me but [Sean Kelly](https://github.com/spkelle2).
+
+```
+CONDA_SUBDIR=osx-64 conda create -n cplex -c ibmdecisionoptimization cplex docplex
+conda activate cplex
+```
+
+I still had trouble with this, as `pip` wasn't working for me in the `cplex` environment created by the above commands, but it did at least let me get basic tests to pass. I'm personally think its awkward that IBM forces you to use rosetta this way ... perhaps if enough people complain then they will release an Apple Silicon whl file for us. 
 
 # setting up xpress to solve on OSX
 
