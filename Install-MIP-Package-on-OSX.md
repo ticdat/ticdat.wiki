@@ -15,7 +15,7 @@ Step 2, if you have an Intel chip (i.e. an old Mac) then you can just `pip insta
 
 For a modern Mac with Apple Silicon (i.e. M1 or M2 chips) then you won't be able to `pip install cplex` directly. AFAIK, this is because IBM doesn't offer a .whl file that works with Apple Silicon architecture. See "We support only intel chip on Mac, not the M1 arm64 chip." from [here](https://github.com/google/or-tools/issues/3499). Also, the file options provided [here](https://pypi.org/project/cplex/#files), which looks like they have `cplex` whl files for Intel but not M1/2 chips.  Also worthwhile info [here](https://discuss.python.org/t/apple-silicon-and-packaging/4516)
 
-That said, there is a solution here based on rosetta. This was all passed on to me by [Sean Kelley](https://github.com/spkelle2), who did some high quality detective work on this topic. 
+That said, there is a solution here based on Rosetta. This was all passed on to me by [Sean Kelley](https://github.com/spkelle2), who did some high quality detective work on this topic.  Run the following from the Terminal window to create and activate a `conda` environment that uses Rosetta to run x86 packages.
 
 ```
 CONDA_SUBDIR=osx-64 conda create -n cplex -c ibmdecisionoptimization cplex docplex
