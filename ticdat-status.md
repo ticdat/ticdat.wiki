@@ -14,6 +14,12 @@ On-line documentation is [here](https://ticdat.github.io/ticdat/).
 pip install ticdat
 ```
 
+or
+
+```
+conda install ticdat::ticdat
+```
+
 # Beta releases
 
 Sometimes it makes sense to share a share a newer version of ticdat than what is available on pypi. Because ticdat is pure Python it is easy to install it directly from Github itself. 
