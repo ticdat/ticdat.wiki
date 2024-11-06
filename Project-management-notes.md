@@ -1,3 +1,6 @@
+# making a new release
+
+Followed the instructions from [here](https://gist.github.com/arsho/fc651bfadd8a0f42be72156fd21bd8a9)
 
 # documentation notes from Sam
 
@@ -28,4 +31,5 @@ Here is the old email from Sam, June 19 2022.
 Problem here is that running `pip install pydoc-markdown` doesn't install a `pydocmd` file in `anaconda3/bin`, it installs a `pydoc-markdown` file. And the links Sam references has a documentation link [here](https://niklasrosenstein.github.io/pydoc-markdown/api/cli/) which seems inconsistent with his 2022 email instructions.
 
 So, are Sam's instructions relevant to some older version? A bit of Goggling indicates that maybe its from [here](https://pypi.org/project/pydoc-markdown/2.1.3/). Indeed when I did `pip install pydoc-markdown==2.1.3` it seemed to create the right file in the `anaconda3/bin` dir. 
+
 
