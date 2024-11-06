@@ -1,6 +1,7 @@
 # making a new release
+ 
+From the project management page, yanking a version appears to be something you can do from the GUI. To upgrade to a new version, you follow the instructions from [here](https://gist.github.com/arsho/fc651bfadd8a0f42be72156fd21bd8a9).
 
-Followed the instructions from [here](https://gist.github.com/arsho/fc651bfadd8a0f42be72156fd21bd8a9)
 
 # documentation notes from Sam
 
