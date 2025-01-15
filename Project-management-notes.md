@@ -1,6 +1,6 @@
 # making a new release
  
-From the project management page, yanking a version appears to be something you can do from the GUI. To upgrade to a new version, you follow the instructions from [here](https://gist.github.com/arsho/fc651bfadd8a0f42be72156fd21bd8a9).
+From the project management page, yanking a version appears to be something you can do from the GUI. To upgrade to a new version, you follow the instructions from [here](https://gist.github.com/arsho/fc651bfadd8a0f42be72156fd21bd8a9). The PyPi GUI has Create API token option. It is (like all tokens) just visible from that initial screen, so I remove it after creation. Scope of "project ticdat" is fine.
 
 
 # documentation notes from Sam
