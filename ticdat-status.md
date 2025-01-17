@@ -20,23 +20,6 @@ or
 conda install ticdat::ticdat
 ```
 
-# Beta releases
-
-Sometimes it makes sense to share a share a newer version of ticdat than what is available on pypi. Because ticdat is pure Python it is easy to install it directly from Github itself. 
-
-So to install a specific tagged version of ticdat (which might be an older version of ticdat, or might be a newer version than what is on pypi) use a `git+https` command. For example, to install the **most recent internal release**.
-
-```
-pip install git+https://github.com/ticdat/ticdat.git@0.2.24.1
-```
-
-Or if you're more brave and know the commit SHA you want
-
-```
-pip install git+https://github.com/ticdat/ticdat.git@97162289a9ca2d9fb251249eaa6b3bedea2a8912
-```
-
-
 ## Additional packages
 
 `ticdat` works almost exclusively with the [Python Standard Library](https://docs.python.org/3/library/). It specifies no auto-installed dependencies.
