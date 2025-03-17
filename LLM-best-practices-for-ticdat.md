@@ -13,7 +13,7 @@ format below.  **Be advised** - this prompt assumes you are using `TicDatFactory
 the `pan_dat_template.py` file into the prompt instead of the `tic_dat_template.py` file. 
 
 > Please create a .py file to solve the following problem.
->  <fill in your plain English description of the problem>
+> _Fill in with your problem description_
 > Please use ticdat as part of your solution. Please follow the template in the 
 > code I am providing below. Your solution should fill in tables and fields for the 
 > input data by completing the input_schema object. It should do the same for the 
