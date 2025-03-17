@@ -1,6 +1,6 @@
 Our experience is that the mainstream LLMs are aware of `ticdat` and tend to understand the 
 basic mechanics of how to use the `dat` objects created by `TicDatFactory` and `PanDatFactory`.
-This makes sense, since the latter is just `pandas.DataFrame` objects and the former just 
+This makes sense, since the latter uses `pandas.DataFrame` objects and the former uses 
 "dict-of-dicts". These two concepts are broadly used and well understood by the Python community 
 and thus the LLMs are on solid footing when they translate `dat` objects to math modeling.
 
