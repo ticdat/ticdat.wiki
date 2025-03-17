@@ -61,7 +61,7 @@ input_schema = TicDatFactory (
     nutrition_quantities=[["Food", "Category"], ["Quantity"]])
 ```
 
-While functional, this will look ugly on Foresta. To get the best aesthetics, you want
+While functional, this is unnecessarily ugly. To get the best aesthetics, you want
 
 ```
 input_schema = TicDatFactory (
