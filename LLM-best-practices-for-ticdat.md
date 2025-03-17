@@ -38,7 +38,7 @@ prompt, subsequent to the text above and preceding the template code that will e
 >    the solve function to read the parameters into a dictionary which can then be referenced
 >    by the rest of the solve logic.
 
-Finally, copy either `pan_dat_template.py` or `tic_dat_template.py` into the prompt, 
+Finally, copy either [`pan_dat_template.py`](https://github.com/ticdat/ticdat/blob/master/examples/expert_section/pan_dat_template.py) or [`tic_dat_template.py`](https://github.com/ticdat/ticdat/blob/master/examples/expert_section/pan_dat_template.py) into the prompt, 
 depending on whether you want to use `DataFrame` objects or dict-of-dict objects to 
 represent your input and solution tables. 
 
