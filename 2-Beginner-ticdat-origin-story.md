@@ -4,7 +4,7 @@
 
 I wanted to use Python to build Mixed-Integer-Programming engines. At the time the only MIP that had a credible Python API was Gurobi, and so I looked to them for guidance. 
 
-The "hello world" code I started with was this diet example [here](https://github.com/ticdat/ticdat/blob/master/examples/expert_section/historical_diet_example.py). (Note this is a Gurobi 5.0 example. The current diet example has changed a bit to use some newer `gurobipy` features, but the older examples still work and are more relevant to the lessons I'm trying to teach here).
+The "hello world" code I started with was this diet example [here](https://github.com/ticdat/ticdat/blob/master/examples/expert_section/historical_exampless/diet.py). (Note this is a Gurobi 5.0 example. The current diet example has changed a bit to use some newer `gurobipy` features, but the older examples still work and are more relevant to the lessons I'm trying to teach here).
 
 From this I learned two things.
 * It's convenient to put the data tables into dictionaries.
@@ -15,10 +15,10 @@ I still think this is a great way to code MIP equations - dictionaries are just 
 ### The solve function
 
 My next question was - "Ok, this is cheating, because the data is hard coded into the engine. What's an engine look like that actually reads/writes data from the file system or a database?". This lead me to the "separate model from data" diet examples below. This is a suite of examples that consist of 4 files. Let me tour them in the sequence that makes the most sense to me, while also suggesting my preferred file names.
-* [dietmodel.py](https://www.gurobi.com/documentation/5.0/examples/node134.html). Ought to be called `dietsolve.py`  since it defines the `solve` function that can be reused with different data sources. `diet.py` would also be a reasonable name. That said, there is a historical reason why "model" might have been used, which I will explain in a second.
-* [diet2.py](https://www.gurobi.com/documentation/5.0/examples/node131.html) Ought to be called `dietdata.py` since all it does is create the input data and launch `dietmodel.solve`. The data here is hard coded into the file.
-* [diet3.py](https://www.gurobi.com/documentation/5.0/examples/node132.html) Ought to be called `dietsql.py` since it launches `dietmodel.solve` from data read from a SQLite database.
-* [diet4.py](https://www.gurobi.com/documentation/5.0/examples/node133.html) Ought to be called `dietxls.py` since it launches  `dietmodel.solve` from data read from an Excel file.
+* [dietmodel.py](https://github.com/ticdat/ticdat/blob/master/examples/expert_section/historical_exampless/dietmodel.py). Ought to be called `dietsolve.py`  since it defines the `solve` function that can be reused with different data sources. `diet.py` would also be a reasonable name. That said, there is a historical reason why "model" might have been used, which I will explain in a second.
+* [diet2.py](https://github.com/ticdat/ticdat/blob/master/examples/expert_section/historical_exampless/diet2.py) Ought to be called `dietdata.py` since all it does is create the input data and launch `dietmodel.solve`. The data here is hard coded into the file.
+* [diet3.py](https://github.com/ticdat/ticdat/blob/master/examples/expert_section/historical_exampless/diet3.py) Ought to be called `dietsql.py` since it launches `dietmodel.solve` from data read from a SQLite database.
+* [diet4.py](https://github.com/ticdat/ticdat/blob/master/examples/expert_section/historical_exampless/diet4.py) Ought to be called `dietxls.py` since it launches  `dietmodel.solve` from data read from an Excel file.
 
 ### Shhhh - here is a secret
 
