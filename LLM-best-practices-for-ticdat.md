@@ -30,7 +30,7 @@ If your input data requires parameters (for example, the number of centroids to 
 center of gravity model), then you should also include the following text in your initial 
 prompt, subsequent to the text above and preceding the template code that will end your prompt.
 
-> Please note that the input data set needs parameters to control things like <fill in appropriately>.
+> Please note that the input data set needs parameters to control things like _fill in appropriately_.
 > Please follow the standard ticdat protocol for input parameters.
 >  - have an input table named parameters with one primary key field and one text field.
 >  - have one line that calls input_schema.add_parameter for each parameter.
