@@ -32,7 +32,7 @@ prompt, subsequent to the text above and preceding the template code that will e
 
 > Please note that the input data set needs parameters to control things like _fill in appropriately_.
 > Please follow the standard ticdat protocol for input parameters.
->  - have an input table named parameters with one primary key field and one text field.
+>  - have an input table named parameters with one primary key field and one data field.
 >  - have one line that calls input_schema.add_parameter for each parameter.
 >  - have a line like full_params = input_schema.create_full_parameters_dict(dat) inside 
 >    the solve function to read the parameters into a dictionary which can then be referenced
