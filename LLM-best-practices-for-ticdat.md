@@ -78,5 +78,5 @@ issues with `solution_schema`.
 
 Feel free to have a conversation with the LLM. If you think something is wrong, describe
 the problem in detail. When used properly, the LLM will do far more than write code for you. 
-It will instead guide you to become a better programmer yourself. 
+It will guide you to become a better programmer yourself. 
 
