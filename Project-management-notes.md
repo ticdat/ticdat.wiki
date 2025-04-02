@@ -12,7 +12,7 @@ Luckily, [Chat](https://chatgpt.com/share/67ec8039-47a0-8005-bd8d-c01a7907ca6e) 
 
 * Use older `twine` (since it worked this time). Again, `python -m pip install "twine==6.0.1"`
 * Go to root of project.
-* `pip install -e .`
+* `pip install -e .` (Don't think we need this, but it smoke tests)
 * `pip install --upgrade build` (won't hurt, don't think we need)
 * `python setup.py sdist bdist_wheel`
 * `python -m twine upload dist/*`
