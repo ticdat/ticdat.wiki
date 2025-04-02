@@ -13,7 +13,7 @@ Luckily, [Chat](https://chatgpt.com/share/67ec8039-47a0-8005-bd8d-c01a7907ca6e) 
 * Use older `twine` (since it worked this time)
 * Go to root of project.
 * `pip install -e .`
-* `pip install --upgrade build` (won't work, don't think we need)
+* `pip install --upgrade build` (won't hurt, don't think we need)
 * `python setup.py sdist bdist_wheel`
 * `python -m twine upload dist/*`
 
