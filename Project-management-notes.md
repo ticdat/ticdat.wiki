@@ -15,6 +15,7 @@ Luckily, [Chat](https://chatgpt.com/share/67ec8039-47a0-8005-bd8d-c01a7907ca6e) 
 * `pip install -e .` (Don't think we need this, but it smoke tests)
 * `pip install --upgrade build` (won't hurt, don't think we need)
 * `python setup.py sdist bdist_wheel`
+* (optional, untested, suggested by chat) `python -m twine check dist/*`
 * `python -m twine upload dist/*`
 
 # documentation notes from Sam
