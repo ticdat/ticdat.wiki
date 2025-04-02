@@ -4,7 +4,7 @@ From the project management page, yanking a version appears to be something you 
 
 ## April 1 2025 notes on making a new release
 
-* I encountered [this](https://stackoverflow.com/questions/79408101/what-is-the-correct-way-of-specifying-the-license-in-pyproject-toml-file-for-a-n) problem. So I did `python -m pip install "twine==6.0.1"`. Sadly, I hit a different problem 
+I encountered [this](https://stackoverflow.com/questions/79408101/what-is-the-correct-way-of-specifying-the-license-in-pyproject-toml-file-for-a-n) problem. So I did `python -m pip install "twine==6.0.1"`. Sadly, I hit a different problem 
 
 > ERROR    InvalidDistribution: Metadata is missing required fields: 
 
