@@ -10,7 +10,7 @@ I encountered [this](https://stackoverflow.com/questions/79408101/what-is-the-co
 
 Luckily, [Chat](https://chatgpt.com/share/67ec8039-47a0-8005-bd8d-c01a7907ca6e)  walked me through a fix. To simplify that outcome, here is my advice for the next time.
 
-* Use older `twine` (since it worked this time)
+* Use older `twine` (since it worked this time). Again, `python -m pip install "twine==6.0.1"`
 * Go to root of project.
 * `pip install -e .`
 * `pip install --upgrade build` (won't hurt, don't think we need)
