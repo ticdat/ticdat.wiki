@@ -17,6 +17,7 @@ Luckily, [Chat](https://chatgpt.com/share/67ec8039-47a0-8005-bd8d-c01a7907ca6e) 
 * `python setup.py sdist bdist_wheel`
 * (optional, untested, suggested by chat) `python -m twine check dist/*`
 * `python -m twine upload dist/*`
+  * Enter the PyPi API key here. Its a cludgey interface, just copy it in. 
 
 # documentation notes from Sam
 
