@@ -11,5 +11,7 @@ In both cases, if no such munging was possible, then the original data was left 
 
 **Multi type field automunging**
 
-Starting with the 0.2.28 release, `ticdat` will automunge fields 
+Starting with the 0.2.28 release, `ticdat` will automunge fields for which the relevant call to `set_data_type`   had `number_allowed` as `True`, `datetime` as `False`, and `strings_allowed` as a non-empty collection or `'*'`. In other words, a column that wasn't already automunging for `datetime`, and that accepts both numbers and text, will now automunge text to numbers, if it is legal to do so. Such a column will now behave very similarly to how a similarly defined parameter automunges.
+
+Since this is new behavior, we want to be nice to programmers who don't want anything to change when they upgrade their `ticdat` package. To disable this new automunging, use the `set_automunge_multitype_fields` function of the `TicDatFactory`/`PanDatFactory`. 
 
