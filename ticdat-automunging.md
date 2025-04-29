@@ -11,3 +11,5 @@ In both cases, if no such munging was possible, then the original data was left 
 
 **Multi type field automunging**
 
+Starting with the 0.2.28 release, `ticdat` will automunge fields 
+
