@@ -1,1 +1,8 @@
-For the most part, `ticdat` doesn't munge the data that it reads from external data sources. When reading from csv, json, Excel or Postgres, `ticdat` tries to accurately reflect the data as its stored. If that means reading in a data cell that will raise a data integrity error later on, so be it. The thinking is, "[explicit is better than implicit](https://peps.python.org/pep-0020/#the-zen-of-python)" 
+I use the term "automunging" to refer to adjusting the data in the `dat` object (either `TicDat` or `PanDat`) returned from one of the `create_tic_dat` or `create_pan_dat` subroutines. 
+
+For the most part, `ticdat` doesn't munge the data that it reads from external data sources. When reading from csv, json, Excel or Postgres, `ticdat` tries to accurately reflect the data as its stored. If that means reading in a data cell that will raise a data integrity error later on, so be it. The thinking is, "[explicit is better than implicit](https://peps.python.org/pep-0020/#the-zen-of-python)", and thus its better for the end user to discover that the data source has data integrity problems, than for those problems to be covered out by the automated munging of data. 
+
+Prior to the 0.2.28 release, automunging did occur in the following ways.
+
+* The parameters table would try to adjust text to `datetime`, or text to number, but only for data rows that corresponded to parameters for which that adjustment was appropriate.
+* For the rest of the tables, if `datetime=True` was true for the data type for a data field, then automunging would attempt to 
