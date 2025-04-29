@@ -9,5 +9,5 @@ Prior to the 0.2.28 release, automunging did occur in the following ways.
 
 In both cases, if no such munging was possible, then the original data was left unadulterated.
 
-** Multi type field automunging ***
+**Multi type field automunging***
 
