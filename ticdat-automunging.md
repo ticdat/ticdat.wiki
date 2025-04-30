@@ -17,3 +17,12 @@ In other words, a multitype column will now automunge in a manner very similar t
 
 Since this is new behavior, we want to be nice to programmers who don't want anything to change when they upgrade their `ticdat` package. To disable this new automunging, use the `set_automunge_multitype_fields` function of the `TicDatFactory`/`PanDatFactory`. 
 
+## invoking the automunging programmatically 
+
+The easiest way to invoke the automunging from a subroutine is to buffer through a JSON string. For example, 
+
+```
+dat2 = tdf.json.create_tic_dat(tdf.json.write_file(dat, ""))
+```
+
+Will create a copy of `dat` that has been processed by whatever automunging is appropriate for `tdf`. This works if `tdf` is a `TicDatFactory` or `PanDatFactory`. 
