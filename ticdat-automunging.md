@@ -5,7 +5,7 @@ For the most part, `ticdat` doesn't munge the data that it reads from external d
 Prior to the 0.2.28 release, automunging did occur in the following ways.
 
 * The parameters table would try to adjust text to `datetime`, or text to number, but only for data rows that corresponded to parameters for which that adjustment was appropriate.
-* For the rest of the tables, if `datetime=True` was true for the data type for a data field, then automunging would attempt to create a `TimeStamp`/`datetime` object a string. 
+* For the rest of the tables, if `datetime=True` was true for the data type of a given field, then automunging would attempt to create a `TimeStamp`/`datetime` object from a string. 
 
 In both cases, if no such munging was possible (i.e. if setting `x = float(x)` would throw an exception) then the original data was left unadulterated.
 
