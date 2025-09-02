@@ -2,7 +2,7 @@
 
 _Remember for future releases_ .. review [here](https://github.com/ticdat/ticdat/issues/144)
 
-`ticdat` 0.2.29 is currently available on [PyPi](https://pypi.python.org/pypi/ticdat/). 
+`ticdat` 0.2.30 is currently available on [PyPi](https://pypi.python.org/pypi/ticdat/). 
 
 `ticdat` supports Python 3.* only. 
 
