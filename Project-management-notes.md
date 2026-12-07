@@ -2,6 +2,10 @@
  
 From the project management page, yanking a version appears to be something you can do from the GUI. To upgrade to a new version, you follow the instructions from [here](https://gist.github.com/arsho/fc651bfadd8a0f42be72156fd21bd8a9). The PyPi GUI has Create API token option. It is (like all tokens) just visible from that initial screen, so I remove it after creation. Scope of "project ticdat" is fine.
 
+## Dec 7 2026 notes on making a new release
+
+It was simple enough (following notes below) that I don't have anything to report. 
+
 ## April 1 2025 notes on making a new release
 
 I encountered [this](https://stackoverflow.com/questions/79408101/what-is-the-correct-way-of-specifying-the-license-in-pyproject-toml-file-for-a-n) problem. So I did `python -m pip install "twine==6.0.1"`. Sadly, I hit a different problem 
