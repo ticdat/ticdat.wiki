@@ -49,4 +49,38 @@ Problem here is that running `pip install pydoc-markdown` doesn't install a `pyd
 
 So, are Sam's instructions relevant to some older version? A bit of Goggling indicates that maybe its from [here](https://pypi.org/project/pydoc-markdown/2.1.3/). Indeed when I did `pip install pydoc-markdown==2.1.3` it seemed to create the right file in the `anaconda3/bin` dir. 
 
+# making the documentation
+
+# Updating TicDat’s online documentation
+
+1. Install the documentation tool version that provides `pydocmd`:
+
+   ```bash
+   python -m pip install pydoc-markdown==2.1.3
+   ```
+
+2. Check out the branch containing the code and docstrings you want to publish.
+
+3. Change into the documentation directory:
+
+   ```bash
+   cd /Users/pjc/src/ticdat/docs
+   ```
+
+4. Build the documentation:
+
+   ```bash
+   pydocmd build
+   ```
+
+5. If the build succeeds, publish:
+
+   ```bash
+   pydocmd gh-deploy
+   ```
+
+This generates the documentation, pushes it to the repository’s `gh-pages` branch, and updates [the online documentation](https://ticdat.github.io/ticdat/) shortly afterward.
+
+These commands worked in our Python 3.14 environment. The warning “Version check skipped: No version specified in previous deployment” did not prevent publication.
+
 
